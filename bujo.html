@@ -441,7 +441,7 @@ const MON3=MONTHS.map(m=>m.slice(0,3));
 const CATS=[['start','Getting Started','✨'],['month','Monthly Pages','🌙'],['colour','Colouring Pages','🖍️'],['plan','Daily & Weekly','🗓️'],['year','Trackers','📈'],['health','Health & Self-Care','💪'],['read','Reading & Study','📚'],['money','Budget & Finance','💰'],['home','Meals & Cleaning','🍽️'],['travel','Travel & Outings','✈️'],['habit','Habits & Goals','🎯'],['season','Seasonal & Holidays','🎄']];
 const T=(k,cols,x)=>Object.assign({type:'table',k,cols},x||{});
 const PAGES=[
- {id:'help',c:'start',i:'💡',t:'How to Use This Planner',d:'Everything you need to know in two minutes.',parts:[{type:'help'}]},
+ {id:'help',c:'start',i:'💡',t:'How to Use This Planner',d:'Everything you need to know in two minutes, plus a fully filled-in example planner to explore.',parts:[{type:'help'}]},
  {id:'covers',c:'start',i:'📔',t:'Cover Pages',d:'Ten line-art covers. Tap one to make it your planner cover, then colour it in.',parts:[{type:'covers'}]},
  {id:'owner',c:'start',i:'🪪',t:'This Journal Belongs To',parts:[{type:'owner'}]},
  {id:'glance',c:'start',i:'🗓️',t:'2027 at a Glance',d:'Tap a month to open its calendar.',parts:[{type:'yglance'}]},
@@ -535,10 +535,11 @@ const MTABS=[['cover','Cover','mcover'],['cal','Planner','cal'],['trk','Trackers
 
 /* ---------- storage ---------- */
 const KEY='glass-planner-2027';
+let DEMO=false,REAL=null;
 let DB={};
 try{DB=JSON.parse(localStorage.getItem(KEY)||'{}')||{}}catch(e){DB={}}
 let saveT,warned=false;
-function save(){clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){if(!warned){warned=true;toast('Could not save on this device. Export a backup from Preferences.')}}},250)}
+function save(){if(DEMO)return;clearTimeout(saveT);saveT=setTimeout(()=>{try{localStorage.setItem(KEY,JSON.stringify(DB))}catch(e){if(!warned){warned=true;toast('Could not save on this device. Export a backup from Preferences.')}}},250)}
 const g=(k,d)=>DB[k]!==undefined?DB[k]:d;
 const s=(k,v)=>{if(v===''||v==null)delete DB[k];else DB[k]=v;save()};
 
@@ -857,9 +858,9 @@ R.help=()=>`<div class="stack">
 <div><h3 style="margin-bottom:6px">Keep your planner safe</h3><p class="muted" style="margin:0">Your pages are saved in this browser on this device only. Go to Preferences and tap Export backup every couple of weeks. To move to a new phone or computer, export on the old one and use Import backup on the new one.</p></div>
 <div><h3 style="margin-bottom:6px">Add it to your home screen</h3><p class="muted" style="margin:0"><b>iPhone/iPad:</b> open the link in Safari → Share → Add to Home Screen. <b>Android:</b> Chrome → ⋮ → Install app. <b>Windows/Mac:</b> Edge or Chrome → Install icon in the address bar.</p></div>
 <div><h3 style="margin-bottom:6px">Printing</h3><p class="muted" style="margin:0">When the planner is opened on its own (not inside another app), each page has a Print button. Print to paper, or choose “Save as PDF”.</p></div>
-<div class="row"><a class="btn pri" href="#owner">Fill in your details</a><a class="btn" href="#covers">Pick a cover</a><a class="btn" href="#prefs">Preferences & backup</a></div></div>`;
+<div class="row"><a class="btn pri" href="#owner">Fill in your details</a><a class="btn" href="#covers">Pick a cover</a><a class="btn" href="#prefs">Preferences & backup</a><button class="btn" data-act="demo">👀 See an example planner</button></div></div>`;
 function bkBanner(){const n=Object.keys(DB).filter(k=>!k.startsWith('set:')).length;if(n<8)return '';const lb=g('set:lastbk');const age=lb?daysBetween(lb,TODAY):999;if(age<14)return '';return `<section class="card glass row" style="justify-content:space-between"><div style="flex:1;min-width:200px"><b>Back up your planner</b><div class="muted" style="font-size:15px">${lb?`Your last backup was ${age} days ago.`:'You haven’t made a backup yet.'} A backup keeps your pages safe if this device is lost or reset.</div></div><button class="btn pri" data-act="exp">Back up now</button></section>`}
-function welcome(){modal(`<div class="eyebrow">Welcome</div><h3>Let’s set up your 2027 Journal Planner</h3><label class="field"><span>Your name</span><input data-b="set:name" placeholder="Your name" autocomplete="given-name"></label><div class="field"><span>Start weeks on</span><div class="chips"><button class="chip ${ws()===0?'on':''}" data-act="wsw" data-v="0">Sunday</button><button class="chip ${ws()===1?'on':''}" data-act="wsw" data-v="1">Monday</button></div></div><p class="muted" style="margin:0">Everything you write is saved on this device. Make a backup from Preferences now and then so you never lose a page.</p><div class="row" style="justify-content:flex-end"><a class="btn" href="#help" data-act="close">How it works</a><button class="btn pri" data-act="close">Start planning</button></div>`,()=>{s('set:welcomed',1);rerender()})}
+function welcome(){modal(`<div class="eyebrow">Welcome</div><h3>Let’s set up your 2027 Journal Planner</h3><label class="field"><span>Your name</span><input data-b="set:name" placeholder="Your name" autocomplete="given-name"></label><div class="field"><span>Start weeks on</span><div class="chips"><button class="chip ${ws()===0?'on':''}" data-act="wsw" data-v="0">Sunday</button><button class="chip ${ws()===1?'on':''}" data-act="wsw" data-v="1">Monday</button></div></div><p class="muted" style="margin:0">Everything you write is saved on this device. Make a backup from Preferences now and then so you never lose a page.</p><div class="row" style="justify-content:flex-end"><button class="btn" data-act="demo">👀 See an example</button><a class="btn" href="#help" data-act="close">How it works</a><button class="btn pri" data-act="close">Start planning</button></div>`,()=>{s('set:welcomed',1);rerender()})}
 const INK=true;
 /* ---------- celebrations & encouragement ---------- */
 const MSG={
@@ -933,6 +934,132 @@ function onTableCheck(k,label){const lab=String(label||'').trim();
  if(k==='goals'||k==='yg:t')big('goal','Goal achieved!',lab?`“${lab}” is done. You did it!`:null);
  else if(k==='debt')big('money','Debt paid off!',lab?`Goodbye, ${lab}! That’s freedom.`:'That’s financial freedom in action.');
  else small({splan:'study',exams:'study',bills:'bills',subs:'money',xgift:'gift',xcard:'xmas'}[k]||'task')}
+const enc=x=>encodeURIComponent(x).replace(/\(/g,'%28').replace(/\)/g,'%29').replace(/'/g,'%27');
+/* ---------- example planner (demo mode: built in memory, never saved) ---------- */
+function buildDemo(){const r=rng(hash('sara-2027'));const P=a=>a[Math.floor(r()*a.length)];const D={};const yes=p=>r()<p;
+ const isoD2=(m,d)=>iso(m,d);
+ const doodle=(name,col)=>{SI=0;const sv=MO[name]().replace(/class="ln"/g,'fill="none"').replace(/fill="#fff"/g,()=>`fill="${P(col)}"`);return 'data:image/svg+xml;charset=utf-8,'+enc(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-14 -14 128 128"><rect x="-14" y="-14" width="128" height="128" fill="#ffffff"/><g stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">${sv}</g></svg>`)};
+ const PAL=['#f9a8d4','#fde68a','#a7f3d0','#bae6fd','#c4b5fd','#fdba74','#fca5a5','#86efac'];
+ // settings & about me
+ Object.assign(D,{'set:welcomed':1,'set:name':'Sara','set:cover':0,'set:ws':g('set:ws',1),'set:cur':g('set:cur','$'),'set:lastbk':TODAY,
+  'own:phone':'+1 555 0123','own:email':'sara@example.com','own:addr':'12 Maple Street, Springfield','own:bday':'1996-05-12','own:emerg':'Mum: +1 555 0188','own:reward':'A big thank you and a coffee on me!','own:found':'Please return it to me. It holds my whole year!','own:quote':'Small steps every day.'});
+ // year pages
+ ['Run my first 5k race','Exercise 3 times a week and drink more water','Save $5,000 and pay off my credit card','Call Mum every Sunday and plan a girls’ trip','Read 24 books and finish an online design course','Visit two new cities and learn to bake bread'].forEach((t,i)=>D['yg:'+i]=t);
+ D['yg:t']=[['Run a 5k','2027-06-30',1],['Save $5,000','2027-12-31',1],['Read 24 books','2027-12-31',1],['Finish design course','2027-09-30',1],['Learn to bake bread','2027-04-30',1],['Visit 2 new cities','2027-10-31','']];
+ ['Bloom','I want to grow a little every day and enjoy the process.','Try one new thing each month and celebrate small wins.','“Bloom where you are planted.”'].forEach((t,i)=>D['woty:'+i]=t);
+ ['Running my first 5k in June and finishing my design course.','Rest is productive. Saying no gives me time for what matters.','Our mountain trip in July and baking with my sister at Christmas.','Read 26 books! Favourite: a cosy mystery series. Song of the year on repeat all summer.','Mum, my sister Aisha and my book club friends.','My morning routine, Sunday planning and my savings habit.'].forEach((t,i)=>D['yrv:'+i]=t);
+ // months
+ const WORD=['Begin','Love','Grow','Bloom','Shine','Flow','Adventure','Savor','Focus','Brave','Thankful','Joy'];
+ const GOALS=[['Set up my planner','Walk 3x a week','No-spend weekends'],['Plan a self-love day','Read 2 books','Cook at home 5 days a week'],['Spring clean my room','Start the design course','Drink 8 glasses a day'],['Plant herbs on the balcony','Run 3k without stopping','Save $400'],['Celebrate Mum’s birthday','Yoga twice a week','Finish course module 2'],['Train for my 5k','Beach day with friends','Declutter my wardrobe'],['Mountain trip','Read by the lake','Try 2 new recipes'],['Summer picnic','Back-to-routine plan','Save $500'],['Finish my design course','Fresh morning routine','Book club every week'],['Autumn walks','Halloween movie night','Pay off credit card'],['Gratitude every day','Host a family dinner','Start holiday saving'],['Christmas baking','Send holiday cards','Reflect on 2027']];
+ const FWD=['A fresh new year and a fresh planner!','Galentine’s brunch with the girls','Longer, sunnier days','Easter with family','Mum’s birthday picnic','My first 5k race!','Our mountain trip ✈️','Summer evenings outside','Cosy autumn reading','Halloween party','Thanksgiving dinner','Christmas with family 🎄'];
+ const EVP=['Dentist 10am','Book club 7pm','Pay rent','Gym class 6pm','Coffee with Aisha','Team meeting 9:30','Haircut 2pm','Call Mum','Grocery run','Movie night','Yoga class','Dinner with friends','Doctor check-up','Car service','Library visit','Farmers market'];
+ for(let m=0;m<12;m++){D[`mc:${m}:word`]=WORD[m];GOALS[m].forEach((t,i)=>D[`mc:${m}:g${i}`]=t);D[`mc:${m}:fwd`]=FWD[m];D[`mc:${m}:ev`]=P(['Mum’s birthday on the 12th','Aisha’s birthday on the 3rd','Work anniversary','Dad’s birthday on the 20th','Book club meet-up','Family dinner on Sunday']);
+  D[`mn:${m}`]=P(['Remember to book the dentist.','Focus on rest this month.','Try the new café near work.','Pay the yearly insurance.','Plan the next trip!']);
+  const n=dim(m);for(let d=1;d<=n;d++){if(yes(.28))D['ev:'+isoD2(m,d)]=P(EVP)}
+ }
+ D['ev:2027-05-12']='My birthday 🎂 Dinner with family';D['ev:2027-06-19']='5k race! 🏃 8am start';D['ev:2027-07-15']='Mountain trip ✈️ Flight 7am';D['ev:2027-12-24']='Christmas Eve at Mum’s';D['ev:2027-01-01']='New Year brunch, set up my planner';
+ // monthly trackers, moods, gratitude
+ const MSEL=['water','workout','read','sleep','skin','nospend'];
+ const GRAT=['Morning coffee in the sun','A long call with Mum','Finishing my book','Fresh flowers on the table','A good night’s sleep','Laughing with friends','A warm shower after a long day','My cosy bed','Homemade soup','A quiet evening walk','Kind words from a colleague','Clean sheets','A productive morning','Rain on the window','My favourite playlist','A surprise message from a friend','Fresh bread from the bakery','Sunshine after rain','Time to read','A hug from my sister'];
+ const HL=['Tried a new pasta recipe','Walked 10,000 steps','Finished a big work task','Movie night at home','Coffee with Aisha','Cleaned out my wardrobe','Saw a beautiful sunset','Started a new book','Yoga class felt amazing','Paid a bill early','Planned my weekend','Baked banana bread','Visited the farmers market','Phone-free evening','Wrote three pages in my journal','Ran 3k without stopping','Lunch outside in the park'];
+ const MW=[.22,.35,.18,.12,.08,.05];const moodPick=()=>{let x=r(),i=0;while(i<5&&x>MW[i]){x-=MW[i];i++}return i};
+ const ypm={},ypsl={},ypw={},ypwo={},ypr={},ypwe={};
+ for(let m=0;m<12;m++){const n=dim(m);const sel=m>=3?[...MSEL,'yoga','journal']:MSEL;D[`mt:sel:${m}`]=sel;
+  sel.forEach((id,k)=>{const o={};const p=Math.min(.95,.55+m*.03+(k%3)*.06);for(let d=1;d<=n;d++)if(yes(p))o[d]=1;D[`mt:${m}:${id}`]=o});
+  const mo={};for(let d=1;d<=n;d++){const v=moodPick();mo[d]=v;ypm[`${m}-${d}`]=Math.min(5,v+1)}D[`mood:${m}`]=mo;
+  for(let d=1;d<=n;d++){const k=isoD2(m,d);if(yes(.88))D['gr:'+k]=P(GRAT);if(yes(.8))D['hl:'+k]=P(HL);if(yes(.85))D['wat:'+k]=4+Math.floor(r()*5);
+   ypsl[`${m}-${d}`]=1+Math.floor(r()*3)+(yes(.3)?1:0);if(yes(.85))ypw[`${m}-${d}`]=yes(.6)?1:2;if(yes(.5))ypwo[`${m}-${d}`]=1+Math.floor(r()*4);if(yes(.7))ypr[`${m}-${d}`]=1+Math.floor(r()*5);
+   const season=[3,3,1,2,1,1,1,1,1,2,2,3][m];ypwe[`${m}-${d}`]=yes(.6)?season:1+Math.floor(r()*5)}
+ }
+ Object.assign(D,{'yp:mood':ypm,'yp:sleep':ypsl,'yp:water':ypw,'yp:workout':ypwo,'yp:read':ypr,'yp:weather':ypwe});
+ ['steps','skin','journal','meditate','walk','healthy','early','grat'].forEach(id=>{const o={};for(let m=0;m<12;m++)for(let d=1;d<=dim(m);d++)if(yes(.55))o[`${m}-${d}`]=1+Math.floor(r()*5);D['yp:'+id]=o});
+ // tetris
+ const TC={books:26,movies:31,workouts:40,save50:28,runs:18,walks:35,meditate:22,recipes:15,places:9,podcasts:26,journal:33,nospend:20,early:27,study:30,selfcare:25,debt:12,kind:19,art:14,water:38,friends:21};
+ Object.entries(TC).forEach(([id,c])=>{const o={};for(let i=0;i<c;i++)o[i]=1;D['tt:'+id]=o});D['tt:books:goal']='When I fill the board I’ll buy a beautiful new bookshelf.';D['tt:workouts:goal']='New running shoes! (Done ✓)';
+ // bingo, doodles, colouring
+ for(let m=0;m<12;m++){const x={};for(let i=0;i<25;i++)if(i!==12&&yes(.45))x[i]=1;if(m%2===0)[10,11,13,14].forEach(i=>x[i]=1);D[`bg:m${m}:x`]=x;
+  const set=MSETS[m];for(let d=1;d<=dim(m);d++)if(yes(.3))D[`dd:${m}:${d}`]=doodle(P([...set,'heart','star','flower']),PAL);
+  const cz={};const pal=[MT[m].a,MT[m].b,MT[m].c,P(PAL),P(PAL),'#fde68a'];for(let i=0;i<170;i++)if(yes(.7))cz[i]=P(pal);D['cz:mart'+m]=cz}
+ const scx={};for(let i=0;i<25;i++)if(i!==12&&yes(.6))scx[i]=1;[2,7,17,22].forEach(i=>scx[i]=1);D['bg:sc:x']=scx;
+ for(let k=0;k<3;k++){const cz={};for(let i=0;i<400;i++)if(yes(.75))cz[i]=P(PAL.concat(['#8b5cf6','#3b82f6','#14b8a6']));D['cz:mand'+k]=cz}
+ const cv={};for(let i=0;i<60;i++)if(yes(.7))cv[i]=P(['#bae6fd','#38bdf8','#a7f3d0','#fde68a','#c4b5fd','#f9a8d4']);D['cz:cov0']=cv;
+ // daily pages (first two weeks of January, plus scattered days)
+ const PRI=['Plan the week','Gym after work','Finish project draft','Call Mum','Grocery shopping','Read 30 pages','Pay bills','Tidy the kitchen','Study design lesson','Meal prep','Walk 8,000 steps','Write in journal'];
+ const SCH={7:'Wake up & stretch',8:'Breakfast + journaling',9:'Work: emails',10:'Team meeting',12:'Lunch walk',13:'Focus work block',15:'Coffee break',17:'Gym class',19:'Dinner',20:'Read & relax',21:'Plan tomorrow',22:'Lights out'};
+ for(let m=0;m<12;m++)for(let d=1;d<=dim(m);d++){const full=(m===0&&d<=14);if(!full&&!yes(.18))continue;const k=isoD2(m,d);
+  [0,1,2].forEach(i=>D[`dp:${k}:${i}`]=P(PRI));if(full)Object.entries(SCH).forEach(([h,t])=>{if(yes(.75))D[`ds:${k}:${h}`]=t});
+  D['gr2:'+k]=P(GRAT);D['gr3:'+k]=P(GRAT);D['dn:'+k]=P(['Felt really productive today.','Tired but happy. Early night!','Great chat with Aisha, we planned our trip.','Remember to buy birthday card for Dad.','Rainy day, perfect for reading.']);
+  ['Oats with berries','Chicken salad wrap','Pasta with veggies'].forEach((t,i)=>D[`meal:${k}:${i}`]=t);
+  D['todo:'+k]=[{t:'Reply to emails',d:1},{t:'Laundry',d:1},{t:P(['Buy milk','Book dentist','Water plants','Send invoice']),d:yes(.7)?1:0}]}
+ D['dp:2027-01-01:0']='Set up my 2027 planner';D['dp:2027-01-01:1']='Write my yearly goals';D['dp:2027-01-01:2']='New Year walk in the park';D['hl:2027-01-01']='Brunch with family and setting up my new planner!';D['wat:2027-01-01']=8;
+ // weekly
+ const FOC=['Rest and recharge','Move my body every day','Finish the big work project','Save money: no takeaway','Read before bed','Be kind to myself','Prep meals on Sunday','Get outside more'];
+ const {n:WN}=weekInfo();for(let w=1;w<=WN;w++){D['wkf:'+w]=P(FOC);D['wkt:'+w]=[{t:'Plan meals',d:1},{t:'Clean bathroom',d:1},{t:P(['Call Grandma','Return library books','Renew gym pass','Back up phone photos']),d:yes(.8)?1:0}]}
+ // routines
+ [['mor',8],['eve',7],['cln',10],['hab',6],['sct',7]].forEach(([k,n])=>{for(let w=1;w<=WN;w++){const o={};for(let si=0;si<n;si++)for(let di=0;di<7;di++)if(yes(.72))o[`${si}-${di}`]=1;D[`rt:${k}:${w}`]=o}});
+ // lists
+ const L2=(items,p)=>items.map(t=>({t,d:yes(p)?1:0}));
+ D['todo:main']=L2(['Renew passport','Order new planner stickers','Book summer flights','Update CV','Buy birthday gift for Dad'],.6);
+ D['todo:errands']=L2(['Post office','Pick up dry cleaning','Pharmacy','Return parcel'],.5);D['todo:someday']=L2(['Learn watercolour','Visit Japan','Run a half marathon','Start a blog'],.1);
+ D['tbr']=L2(['The cosy café mystery','Atomic habits','A gentleman in Moscow','Project Hail Mary','The Midnight Library','Little Women'],.5);D['faves']=L2(['Pride and Prejudice','The Alchemist','Harry Potter series'],0);
+ D['groc:p']=L2(['Bananas','Spinach','Tomatoes','Avocados','Lemons'],.5);D['groc:d']=L2(['Milk','Greek yoghurt','Eggs','Cheddar'],.5);D['groc:x']=L2(['Oats','Pasta','Olive oil','Coffee beans','Rice'],.5);
+ D['deep']=L2(['Oven','Fridge','Windows','Curtains','Mattress','Baseboards','Light fixtures','Grout','Behind appliances','Car interior'],.8);
+ D['pack']=L2(['Passport / ID','Tickets & bookings','Phone & charger','Wallet & cards','Toiletries','Medication','Underwear & socks','Pyjamas','Outfits','Hiking shoes','Jacket','Sunglasses','Sunscreen','Power bank','Book'],.92);
+ D['bucket']=L2(['See the northern lights','Run a 5k','Learn to bake bread','Take a pottery class','Visit Paris','Go hot-air ballooning','Swim in the sea at night'],.45);
+ D['places']=L2(['New café on 5th street','Botanical garden','Lakeside trail','Art museum','The old bookshop'],.6);
+ D['bd:a']=L2(['Book doctor appointment','Sort out phone plan','Plan Mum’s birthday','Ask about a raise'],.5);
+ D['b:spr']=L2(['Plant a garden','Picnic in the park','Spring clean','Visit a flower field','Fly a kite','Farmers market','Bike ride','Watch the rain'],.85);
+ D['b:sum']=L2(['Beach day','Road trip','Stargazing','Outdoor movie','Make ice cream','Camping','Swim in a lake','Watch fireworks'],.85);
+ D['b:aut']=L2(['Apple picking','Pumpkin patch','Bake a pie','Leaf walk','Cozy reading day','Bonfire night','Make soup','Spooky movie marathon'],.85);
+ D['b:win']=L2(['Build a snowman','Ice skating','Hot cocoa bar','Holiday market','Cozy movie night','Make a gingerbread house','Winter hike','Write a year-end letter'],.75);
+ D['xwish']=L2(['Cosy knitted blanket','New running watch','Pottery class voucher','Perfume','Book: The Night Circus'],.4);D['xmenu']=L2(['Roast chicken','Garlic potatoes','Green beans','Gravy','Chocolate yule log','Mulled juice'],.5);
+ // tables
+ D['bday']=[['Mum','2027-05-12','Silk scarf'],['Dad','2027-08-20','Coffee machine'],['Aisha (sister)','2027-03-03','Concert tickets'],['Grandma','2027-11-02','Photo album'],['Lily (best friend)','2027-09-14','Spa voucher'],['Uncle Sam','2027-02-25','Book']];
+ D['cd:main']=[['New Year 2028','2028-01-01'],['Christmas','2027-12-25'],['My birthday','2027-05-12'],['5k race','2027-06-19']];D['cd:trip']=[['Mountain trip','2027-07-15'],['Beach weekend','2027-08-21']];
+ D['ex']=[['2027-01-04','Brisk walk','40','180','Felt great'],['2027-01-06','Yoga','30','120','Morning flow'],['2027-01-08','Gym: legs','45','300',''],['2027-01-11','Run','25','250','2.5 km'],['2027-01-13','Swimming','35','280',''],['2027-01-15','Pilates','40','200','New class'],['2027-02-02','Run','30','300','3 km!'],['2027-03-10','Cycling','60','450','Park loop'],['2027-06-19','5k race','34','420','Finished! 🎉']];
+ D['wt:0']='70 kg';D['wt:1']='63 kg';D['wt:2']='To feel strong and full of energy.';
+ D['wt:t']=MONTHS.map((_,m)=>[isoD2(m,1),(70-m*0.6+(r()-.5)*0.6).toFixed(1),(82-m*0.4).toFixed(0),m===5?'Race month!':'']);
+ D['ws']=[['2027-01-01','8','7.5',4],['2027-01-02','6','8',5],['2027-01-03','7','6.5',3],['2027-01-04','8','7',4],['2027-01-05','5','6',2],['2027-01-06','8','8',5],['2027-01-07','7','7.5',4]];
+ D['rlog']=[['The Midnight Library','Matt Haig','2027-01-02','2027-01-12','304',5],['Atomic Habits','James Clear','2027-01-13','2027-01-25','320',5],['Little Women','Louisa May Alcott','2027-02-01','2027-02-20','449',4],['Project Hail Mary','Andy Weir','2027-02-22','2027-03-08','476',5],['The Alchemist','Paulo Coelho','2027-03-10','2027-03-14','208',4],['Educated','Tara Westover','2027-03-20','2027-04-05','352',5],['A Gentleman in Moscow','Amor Towles','2027-04-08','2027-05-01','462',4],['The Night Circus','Erin Morgenstern','2027-05-03','2027-05-20','400',4]];
+ D['brev']=[['The Midnight Library','Matt Haig','Fiction',5,'2027-01-12','“You don’t have to understand life. You just have to live it.”','A warm, hopeful book about choices. Made me grateful for my own life.'],['Atomic Habits','James Clear','Self-help',5,'2027-01-25','“You do not rise to the level of your goals. You fall to the level of your systems.”','Practical and easy to follow. I started habit stacking right away.'],['Project Hail Mary','Andy Weir','Sci-fi',5,'2027-03-08','“Amaze, amaze, amaze!”','Funny, smart and so much heart. Best book of the year so far!']];
+ const rc={};for(let i=0;i<19;i++)rc[i]=1;D['ch:read30']=rc;
+ D['splan']=[['Design course','Colour theory','2027-02-15','High',1],['Design course','Typography','2027-03-15','High',1],['Design course','Layout & grids','2027-04-30','Medium',1],['Design course','Final project','2027-09-01','High',1],['Spanish','Basics A1','2027-06-30','Low',''],['Excel','Pivot tables','2027-05-15','Medium','']];
+ D['strk']=[['2027-01-05','Design course','1.5',4,'Colour wheel'],['2027-01-07','Design course','2',5,'Great focus'],['2027-01-10','Spanish','0.5',3,'Duolingo'],['2027-01-12','Design course','1',4,''],['2027-01-14','Excel','1',3,'Formulas'],['2027-01-17','Design course','2.5',5,'Project 1 done']];
+ D['exams']=[['Colour theory quiz','2027-02-15','90%','95%',1],['Typography project','2027-03-15','A','A-',1],['Final portfolio','2027-09-01','Pass','Distinction',1],['Spanish A1 test','2027-06-30','Pass','','']];
+ for(let m=0;m<12;m++){D[`bud:${m}:inc`]=[['Salary','3200'],['Side income',String(250+Math.floor(r()*300))]];
+  const B=[1200,180,350,120,90,60,150,150,60,80,500,200,60,80];D[`bud:${m}:exp`]=BUDGET_EXP.map((c,i)=>[c,String(B[i]),String(Math.round(B[i]*(0.75+r()*0.35)))])}
+ ['$5,000 emergency fund','Credit card ($1,200)','New laptop for design work'].forEach((t,i)=>D['ybg:'+i]=t);
+ D['exp']=[['2027-01-03','Groceries','Food','64.20'],['2027-01-04','Bus pass','Transport','45'],['2027-01-06','Coffee with Aisha','Eating out','8.50'],['2027-01-08','Gym membership','Health','30'],['2027-01-10','New notebook','Shopping','12'],['2027-01-12','Electricity bill','Utilities','58.75'],['2027-01-15','Birthday gift','Gifts','35'],['2027-01-18','Pharmacy','Health','14.30']];
+ D['inc']=[['2027-01-01','Salary','3200','January pay'],['2027-01-15','Freelance logo','250','Design client'],['2027-02-01','Salary','3200',''],['2027-02-20','Sold old bike','120','']];
+ D['spend']=[['2027-01-03','Need','Groceries','64.20'],['2027-01-06','Want','Coffee & cake','8.50'],['2027-01-09','Want','New lipstick','18'],['2027-01-10','Need','Phone top-up','15'],['2027-01-13','Want','Cinema','12']];
+ const ticks=Array(12).fill(1);D['bills']=[['Rent','1st','1200',...ticks],['Electricity','12th','60',...ticks],['Phone','18th','25',...ticks],['Internet','20th','40',...ticks],['Gym','8th','30',...ticks],['Insurance','25th','45',...ticks.slice(0,11),'']];
+ D['subs']=[['Music streaming','10.99','2027-03-01',1],['Video streaming','15.49','2027-04-12',1],['Cloud storage','2.99','2027-06-01',1],['Fitness app','9.99','2027-02-15','']];
+ const s52={};for(let i=0;i<46;i++)s52[i]=1;D['s52']=s52;const s100={};for(let i=0;i<100;i++)if(yes(.62))s100[i]=1;D['s100']=s100;
+ D['debt']=[['Credit card','0','19.9','50',1],['Student loan','8400','4.5','150',''],['Phone contract','120','0','30','']];
+ const {off}=weekInfo();for(let w=1;w<=6;w++){const st=weekStart(w);for(let i=0;i<7;i++){const dt=new Date(st);dt.setDate(dt.getDate()+i);if(dt.getFullYear()!==Y)continue;const k=isoD(dt);
+  D[`meal:${k}:0`]=P(['Oats with berries','Yoghurt & granola','Eggs on toast','Smoothie bowl']);D[`meal:${k}:1`]=P(['Chicken salad','Lentil soup','Tuna wrap','Leftover pasta']);D[`meal:${k}:2`]=P(['Veggie stir-fry','Salmon & rice','Homemade pizza','Chicken curry','Tacos']);D[`meal:${k}:3`]=P(['Apple & peanut butter','Popcorn','Fruit','Nuts'])}
+  D['mealn:'+w]='Cook rice and chop veggies on Sunday.'}
+ const dc={};for(let i=0;i<26;i++)dc[i]=1;D['ch:decl']=dc;
+ D['trips']=[['Mountain cabin','15–20 July','Train + hire car','Pine Lodge cabin','900','Sunrise hike, lake swim, stargazing','Pack warm layers for evenings!'],['Beach weekend','21–22 August','Drive (3 hours)','Seaside B&B','300','Fish & chips on the pier, sunset walk','Book parking in advance.']];
+ D['tact']=[['2027-07-15','10:00','Check in & lake walk','Pine Lake','0'],['2027-07-16','07:00','Sunrise hike','Eagle Peak','0'],['2027-07-16','13:00','Picnic lunch','Meadow','25'],['2027-07-17','11:00','Kayaking','Pine Lake','40'],['2027-07-18','19:00','Dinner in town','Old Mill','60'],['2027-07-19','21:00','Stargazing','Cabin deck','0']];
+ D['goals']=[['Run a 5k','Feel fit and proud','Couch-to-5k app','2027-06-19',1],['Save $5,000','Feel safe with money','Auto-transfer $400/month','2027-12-31',1],['Finish design course','New career path','1 lesson a week','2027-09-01',1],['Read 24 books','Relax & learn','20 pages a night','2027-12-31',1],['Learn Spanish','Travel confidently','Duolingo daily','2027-12-31','']];
+ D['gset:0']='Healthier, calmer and more confident. Doing work I love and saving for my future.';D['gset:1']='Busy weeks. My plan: Sunday planning and small daily steps.';
+ const VB=[['Run my first 5k','star'],['Travel more','balloon'],['Healthy & strong','heart'],['Read 24 books','book'],['Save money','sun'],['Calm mind','flower'],['Grow my career','leaf'],['Family time','mug'],['Bloom','tulip']];
+ VB.forEach(([t,s],i)=>D['vb:'+i]={t,img:doodle(s,PAL)});
+ ['Become a confident designer','It’s creative work I love','Finish the online course','Build a portfolio of 6 projects','Get my first design client','Feeling not good enough; little time','Celebrate small wins; 1 hour every Saturday','Feedback from my book club friend who is a designer','A weekend away 🎉'].forEach((t,i)=>D['gmap:'+i]=t);
+ D['bd:0']='Need to book doctor. Mum’s birthday gift ideas: scarf? Plan summer trip dates. Ask Aisha about the concert. Call the bank about the card. Try that new recipe. Too much screen time lately, maybe a phone-free evening?';
+ D['pos']=[{t:'You ran 5k! You can do hard things. 💪',c:0},{t:'Rest is productive too.',c:2},{t:'Mum said she’s proud of me today. ❤️',c:1},{t:'Small steps still count.',c:3},{t:'Finished my course! Designer era begins.',c:4},{t:'Be the energy you want to attract.',c:5}];
+ ['Decorating the tree with Mum and Aisha while carols play.','Baking gingerbread when I was little and burning the first batch!','My health, my family and finishing my course.','Slow, cosy and full of laughter.','Mum: rest. Aisha: a great new job. Lily: an amazing trip.','Christmas lights walk, cookie swap and the family games night.'].forEach((t,i)=>D['xj:'+i]=t);
+ D['xgift']=[['Mum','Silk scarf','40','38',1,1],['Dad','Coffee beans set','30','28',1,1],['Aisha','Concert tickets','80','75',1,''],['Grandma','Photo calendar','25','22',1,1],['Lily','Candle & book','30','27',1,''],['Secret Santa','Mug & cocoa','15','15',1,1]];
+ const adv={};for(let i=0;i<25;i++)adv[i]=1;D['ch:adv']=adv;
+ D['xcard']=[['Grandma','8 Oak Road',1,1],['Aunt May','22 Lake View',1,1],['The Johnsons','5 Elm Street',1,''],['Mrs Patel (neighbour)','Next door',1,1],['Lily','14 River Lane',1,1]];
+ const f30={};for(let i=0;i<30;i++)f30[i]=1;D['ch:fit30']=f30;const s30={};for(let i=0;i<24;i++)s30[i]=1;D['ch:self30']=s30;
+ const RVA=[['Kept my morning routine almost every day.','Started my design course and loved it.','Lots of reading and early nights.'],['Low energy some days.','Busy weeks at work.','Too much screen time.'],['Small steps add up.','Rest helps me do more.','Planning on Sunday makes my week calmer.'],['Brunch with friends.','My first 5k training run.','Movie night with Aisha.'],['Water, reading, skincare.','Walking 3x a week.','No-spend weekends.'],['Go to bed earlier.','Cook more at home.','Less scrolling at night.'],['Run 3k, read 2 books, save $400.','Finish module 2, yoga twice a week.','Plan the summer trip.'],['8/10, a calm and happy month.','7/10, busy but good.','9/10, so many good moments!']];
+ for(let m=0;m<12;m++)RVA.forEach((a,i)=>D[`rv:${m}:${i}`]=P(a));
+ return D}
+function enterDemo(){if(DEMO)return;REAL=DB;DB=buildDemo();DEMO=true;CUR.d=`${Y}-01-01`;CUR.w=1;CUR.bedit=false;closeCele();location.hash='#home';render();toast('This is Sara’s example planner. Look around!')}
+function exitDemo(){if(!DEMO)return;DB=REAL||{};REAL=null;DEMO=false;CUR.d=IN27?TODAY:`${Y}-01-01`;CUR.w=null;CUR.bedit=false;closeCele();location.hash='#home';render();toast('Welcome to your own planner ✨')}
+const demoBanner=()=>`<section class="card glass row" style="justify-content:space-between;border-style:dashed;padding:12px 16px"><div style="flex:1;min-width:200px"><b>👀 Example planner</b><div class="muted" style="font-size:14px">This is how Sara used every page in 2027. Look around and tap things. Nothing here is saved.</div></div><button class="btn pri" data-act="demoexit">Start my own planner</button></section>`;
 /* ---------- views ---------- */
 function partCard(part,c,showH){const html=R[part.type](part,c);const plain=['daily','weekly'].includes(part.type);if(plain)return html;return `<section class="card glass">${part.h?`<h3>${esc(part.h)}</h3>`:''}${html}</section>`}
 function mstrip(){return `<div class="chips">${MONTHS.map((n,m)=>`<button class="chip ${CUR.m===m?'on':''}" data-act="setm" data-m="${m}">${MT[m].e} ${MON3[m]}</button>`).join('')}</div>`}
@@ -949,14 +1076,14 @@ function homeView(){const cv=+g('set:cover',0);const name=g('set:name','');let i
  else info=`<div class="eyebrow">Looking back</div><h1>Your 2027 planner</h1>`;
  const m=CUR.m;const mood=IN27?g(`mood:${m}`,{})[NOW.getDate()]:undefined;
  return `${bkBanner()}<section class="hero glass"><a class="cover" href="#covers" aria-label="Change cover">${coverInner(cv)}</a><div class="stack">${info}<p class="muted" style="margin:0">${MT[m].e} ${MONTHS[m]} theme: ${MT[m].n}. <span class="hand">“${MT[m].q}”</span></p>
- ${IN27?`<div><div class="eyebrow" style="margin-bottom:6px">How are you feeling today?</div><div class="qmood">${MOODS.map((x,i)=>`<button class="${mood===i?'on':''}" data-act="qmood" data-i="${i}" title="${x[0]}" aria-label="${x[0]}">${x[1]}</button>`).join('')}</div></div>`:`<div class="row"><a class="btn pri" href="#owner">Make it yours</a><a class="btn" href="#ygoals">Set 2027 goals</a></div>`}</div></section>
+ ${IN27?`<div><div class="eyebrow" style="margin-bottom:6px">How are you feeling today?</div><div class="qmood">${MOODS.map((x,i)=>`<button class="${mood===i?'on':''}" data-act="qmood" data-i="${i}" title="${x[0]}" aria-label="${x[0]}">${x[1]}</button>`).join('')}</div></div>`:`<div class="row"><a class="btn pri" href="#owner">Make it yours</a><a class="btn" href="#ygoals">Set 2027 goals</a><button class="btn" data-act="demo">👀 See an example</button></div>`}</div></section>
  <div class="quick"><a class="glass" href="#daily"><span class="ic">☀️</span>Daily planner<small>${IN27?'Plan today':'Starts Jan 1'}</small></a><a class="glass" href="#weekly"><span class="ic">📅</span>This week<small>Week ${curWeek()}</small></a><a class="glass" href="#m${m}-cover"><span class="ic">${MT[m].e}</span>${MONTHS[m]}<small>Cover, planner, trackers</small></a><a class="glass" href="#pixels"><span class="ic">🟪</span>Year in pixels<small>46 trackers</small></a></div>
  <div class="mtiles" style="grid-template-columns:repeat(auto-fill,minmax(96px,1fr))">${MONTHS.map((n,i)=>`<a class="mtile glass" href="#m${i}-cover" style="--ta:${MT[i].a};--tb:${MT[i].b};aspect-ratio:auto;padding:12px;gap:4px"><span class="e" style="font-size:22px">${MT[i].e}</span><b style="font-size:15px">${MON3[i]}</b></a>`).join('')}</div>
  <div class="tiles">${CATS.map(c=>`<div class="tile glass"><h4><a href="#cat-${c[0]}">${c[2]} ${c[1]}</a></h4><ul>${PAGES.filter(p=>p.c===c[0]).slice(0,6).map(p=>`<li><a href="#${p.id}">${p.t}</a></li>`).join('')}</ul></div>`).join('')}</div>`}
 function prefsView(){return `<div class="ph"><div><div class="eyebrow">Preferences</div><h1>⚙️ Preferences & backup</h1></div></div>
  <section class="card glass"><h3>Planner</h3><div class="fgrid"><label class="field"><span>Your name</span><input data-b="set:name"></label><label class="field"><span>Week starts on</span><select data-chg="wsset" id="wsset"><option value="0" ${ws()===0?'selected':''}>Sunday</option><option value="1" ${ws()===1?'selected':''}>Monday</option></select></label><label class="field"><span>Currency symbol</span><input data-b="set:cur" data-def="$" maxlength="4"></label><label class="field"><span>Celebration pop-ups</span><select data-chg="cheerset" id="cheerset">${[['all','Every win'],['big','Only big moments'],['off','Off']].map(o=>`<option value="${o[0]}" ${g('set:cheer','all')===o[0]?'selected':''}>${o[1]}</option>`).join('')}</select></label></div></section>
  <section class="card glass"><h3>Backup</h3><p class="muted" style="margin-top:0">Your planner is saved in this browser on this device. Export a backup regularly, and import it to move your planner to another phone or computer.</p><p class="muted" style="margin-top:0;font-size:15px">Last backup: <b>${g('set:lastbk')?parse(g('set:lastbk')).toLocaleDateString():'never'}</b> · Space used: <b>${Math.round(JSON.stringify(DB).length/1024).toLocaleString()} KB</b> of about 5,000 KB</p><div class="row"><button class="btn pri" data-act="exp">Export backup</button><label class="btn" for="impf">Import backup</label><button class="btn" data-act="impt">Restore from text</button><input type="file" id="impf" accept=".json,application/json" data-imp hidden><button class="btn danger" data-act="reset">Erase everything</button></div></section>
- <section class="card glass"><h3>Install as an app</h3><div class="grid3"><div><b>iPhone & iPad</b><p class="muted" style="margin:4px 0 0">Open the planner in Safari, tap Share, then “Add to Home Screen”.</p></div><div><b>Android</b><p class="muted" style="margin:4px 0 0">Open it in Chrome, tap ⋮, then “Install app” or “Add to Home screen”.</p></div><div><b>Windows</b><p class="muted" style="margin:4px 0 0">Open it in Edge or Chrome, then choose “Install” from the address bar or the ⋯ menu → Apps.</p></div></div></section><section class="card glass"><h3>Help</h3><div class="row"><a class="btn" href="#help">How to use this planner</a>${SHOP.name?`<span class="muted">Made with care by ${SHOP.link?`<a href="${esc(SHOP.link)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(SHOP.name)}</a>`:esc(SHOP.name)}</span>`:''}</div></section>`}
+ <section class="card glass"><h3>Install as an app</h3><div class="grid3"><div><b>iPhone & iPad</b><p class="muted" style="margin:4px 0 0">Open the planner in Safari, tap Share, then “Add to Home Screen”.</p></div><div><b>Android</b><p class="muted" style="margin:4px 0 0">Open it in Chrome, tap ⋮, then “Install app” or “Add to Home screen”.</p></div><div><b>Windows</b><p class="muted" style="margin:4px 0 0">Open it in Edge or Chrome, then choose “Install” from the address bar or the ⋯ menu → Apps.</p></div></div></section><section class="card glass"><h3>Help</h3><div class="row"><a class="btn" href="#help">How to use this planner</a><button class="btn" data-act="demo">👀 See an example planner</button>${SHOP.name?`<span class="muted">Made with care by ${SHOP.link?`<a href="${esc(SHOP.link)}" target="_blank" rel="noopener" style="text-decoration:underline">${esc(SHOP.name)}</a>`:esc(SHOP.name)}</span>`:''}</div></section>`}
 
 /* ---------- nav ---------- */
 const NAV=[['home','🏠','Home'],['daily','☀️','Today'],['weekly','📅','Week'],['months','🌙','Months'],['all','🗂️','All pages']];
@@ -977,7 +1104,7 @@ function render(keepScroll){const route=decodeURIComponent(location.hash.slice(1
  else html=homeView();
  if(route==='daily')CUR.m=parse(CUR.d).getMonth();
  setMonthTheme(CUR.m);renderNav(route);
- const v=$('#view');v.innerHTML=html.replace(/\uFE0F/g,'');bind(v);
+ if(DEMO)html=demoBanner()+html;const v=$('#view');v.innerHTML=html.replace(/\uFE0F/g,'');bind(v);
  if(!keepScroll&&lastRoute!==route)window.scrollTo(0,0);lastRoute=route;
  document.title=(PG[route]?PG[route].t+' · ':'')+'2027 Journal Planner'}
 const rerender=()=>render(true);
@@ -1011,6 +1138,8 @@ function resizeImg(file,max,cb){const rd=new FileReader();rd.onload=()=>{const i
 /* ---------- actions ---------- */
 const A={
  close:closeModal,
+ demo:()=>{if(!$('#modal').hidden)closeModal();enterDemo()},
+ demoexit:()=>exitDemo(),
  impt:()=>modal(`<h3>Restore from text</h3><p class="muted" style="margin:0">Paste the whole backup text you copied earlier. It starts with { and ends with }.</p><textarea id="imptx" rows="7" placeholder="Paste your backup here"></textarea><div class="row" style="justify-content:flex-end"><button class="btn" data-act="close">Cancel</button><button class="btn pri" data-act="imptgo">Restore</button></div>`),
  imptgo:()=>{let data;try{data=JSON.parse($('#imptx').value.trim())}catch(e){toast('That text isn’t a complete planner backup. Copy all of it and try again.');return}if(!data||typeof data!=='object'||Array.isArray(data)){toast('That text isn’t a planner backup.');return}confirmBox('Restoring replaces everything currently in this planner with the backup.',()=>{DB=data;save();applyTheme();toast('Backup restored');render()},'Restore backup')},
  celex:()=>closeCele(),
@@ -1068,7 +1197,7 @@ const A={
  copybk:()=>{const t=$('#bk');navigator.clipboard?.writeText(t.value).then(()=>toast('Backup copied'),()=>{t.select();toast('Select all and copy the text')})??(t.select(),toast('Select all and copy the text'))},
  reset:()=>confirmBox('This erases every page of your planner on this device. Export a backup first if you might want it back.',()=>{DB={};try{localStorage.removeItem(KEY)}catch(e){}toast('Planner erased');render()},'Erase everything'),
 };
-document.addEventListener('click',e=>{const sh=e.target.closest('svg[data-cz] [data-s]');if(sh){const k='cz:'+sh.closest('svg[data-cz]').dataset.cz;const f=g(k,{});const i=sh.dataset.s;if(CUR.cr==='#fff')delete f[i];else f[i]=CUR.cr;s(k,Object.keys(f).length?f:null);sh.setAttribute('fill',CUR.cr);if(CUR.cr!=='#fff'&&Object.keys(f).length%12===0)small('colour');return}const el=e.target.closest('[data-act]');if(!el)return;const f=A[el.dataset.act];if(f){if(el.tagName==='BUTTON'||el.getAttribute('role')==='button')e.preventDefault();f(el,e)}});
+document.addEventListener('click',e=>{const sh=e.target.closest('svg[data-cz] [data-s]');if(sh){const k='cz:'+sh.closest('svg[data-cz]').dataset.cz;const f=g(k,{});const i=sh.dataset.s;if(CUR.cr==='#fff')delete f[i];else f[i]=CUR.cr;s(k,Object.keys(f).length?f:null);sh.setAttribute('fill',CUR.cr);if(CUR.cr!=='#fff'&&Object.keys(f).length%12===0)small('colour');return}const el=e.target.closest('[data-act]');if(!el)return;if(DEMO&&['exp','reset','impt'].includes(el.dataset.act)){e.preventDefault();toast('This is the example planner. Tap “Start my own planner” first.');return}const f=A[el.dataset.act];if(f){if(el.tagName==='BUTTON'||el.getAttribute('role')==='button')e.preventDefault();f(el,e)}});
 document.addEventListener('submit',e=>{const f=e.target;if(!f.dataset.form)return;e.preventDefault();const inp=f.querySelector('input[name=t]');const v=inp.value.trim();if(!v)return;
  if(f.dataset.form==='la'){const k=f.dataset.k,it=L(k);it.push({t:v,d:0});s(k,it);refreshList(k);setTimeout(()=>$(`#la-${hash(k)}`)?.focus(),0)}
  else if(f.dataset.form==='mtcustom'){const id='cu'+Date.now().toString(36);s(`mt:name:${id}`,v);const sk=`mt:sel:${CUR.m}`;s(sk,[...g(sk,['water','workout','read','sleep','skin','nospend']),id]);rerender()}
@@ -1095,6 +1224,7 @@ document.addEventListener('change',e=>{const t=e.target,ds=t.dataset;
  else if(ds.chg==='wsset'){s('set:ws',+t.value);CUR.w=null;toast('Week start updated')}
  else if(ds.chg==='themeset'){s('set:theme',t.value);applyTheme()}
  else if(ds.vb!=null&&t.files[0]){resizeImg(t.files[0],640,url=>{const k=`vb:${ds.vb}`;const v=g(k,{});v.img=url;s(k,v);rerender()})}
+ else if(ds.imp!=null&&t.files[0]&&DEMO){toast('Tap “Start my own planner” first.');t.value=''}
  else if(ds.imp!=null&&t.files[0]){const rd=new FileReader();rd.onload=()=>{let data;try{data=JSON.parse(rd.result)}catch(err){toast('That file is not a planner backup.');return}if(!data||typeof data!=='object'){toast('That file is not a planner backup.');return}confirmBox('Importing replaces everything currently in this planner with the backup.',()=>{DB=data;save();applyTheme();toast('Backup imported');render()},'Import backup')};rd.readAsText(t.files[0]);t.value=''}});
 
 window.addEventListener('hashchange',()=>{CUR.bedit=false;render()});
