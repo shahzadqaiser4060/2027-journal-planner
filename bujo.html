@@ -1058,7 +1058,7 @@ function buildDemo(){const r=rng(hash('sara-2027'));const P=a=>a[Math.floor(r()*
  for(let m=0;m<12;m++)RVA.forEach((a,i)=>D[`rv:${m}:${i}`]=P(a));
  return D}
 function enterDemo(){if(DEMO)return;REAL=DB;DB=buildDemo();DEMO=true;CUR.d=`${Y}-01-01`;CUR.w=1;CUR.bedit=false;closeCele();location.hash='#home';render();toast('This is Sara’s example planner. Look around!')}
-function exitDemo(){if(!DEMO)return;DB=REAL||{};REAL=null;DEMO=false;CUR.d=IN27?TODAY:`${Y}-01-01`;CUR.w=null;CUR.bedit=false;closeCele();location.hash='#home';render();toast('Welcome to your own planner ✨')}
+function exitDemo(){if(!DEMO)return;DB=REAL||{};REAL=null;DEMO=false;CUR.d=IN27?TODAY:`${Y}-01-01`;CUR.w=null;CUR.bedit=false;closeCele();location.hash='#home';render();toast('Welcome to your own planner ✨');if(!g('set:welcomed'))setTimeout(welcome,400)}
 const demoBanner=()=>`<section class="card glass row" style="justify-content:space-between;border-style:dashed;padding:12px 16px"><div style="flex:1;min-width:200px"><b>👀 Example planner</b><div class="muted" style="font-size:14px">This is how Sara used every page in 2027. Look around and tap things. Nothing here is saved.</div></div><button class="btn pri" data-act="demoexit">Start my own planner</button></section>`;
 /* ---------- views ---------- */
 function partCard(part,c,showH){const html=R[part.type](part,c);const plain=['daily','weekly'].includes(part.type);if(plain)return html;return `<section class="card glass">${part.h?`<h3>${esc(part.h)}</h3>`:''}${html}</section>`}
@@ -1094,7 +1094,7 @@ function renderNav(route){setTimeout(()=>['#side','#tabbar','#topbar'].forEach(q
  $('#topbar').innerHTML=`${back&&route!=='home'?`<a class="iconbtn" href="${back}" aria-label="Back">‹</a>`:`<div class="logo">27</div>`}<div class="t">${esc(title)}</div><a class="iconbtn" href="#prefs" aria-label="Preferences">⚙️</a>`}
 
 let lastRoute=null;
-function render(keepScroll){const route=decodeURIComponent(location.hash.slice(1))||'home';const mm=route.match(/^m(\d{1,2})-([a-z]+)$/);let html;
+function render(keepScroll){const route=decodeURIComponent(location.hash.slice(1))||'home';if(route==='example'&&!DEMO){enterDemo();return}const mm=route.match(/^m(\d{1,2})-([a-z]+)$/);let html;
  if(mm&&+mm[1]<12){CUR.m=+mm[1];html=monthPage(CUR.m,mm[2])}
  else if(PG[route])html=pageView(PG[route]);
  else if(route==='months')html=monthsHub();
