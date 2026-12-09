@@ -1,0 +1,479 @@
+(sans effet)
+A4 / Lettre
+Compte
+Nom du compte
+Ajouter un article
+Ajouter un tiers
+Ajouter un compte bancaire
+Adresse
+Lié à une facture d'achat (facultatif)
+Lié à une facture (facultatif)
+Tout
+Soldé
+Toute la période
+Toutes les opérations (CSV)
+Montant
+Montant HT
+Montant en lettres
+Mt
+Apparence
+Signature autorisée
+Retour
+Sauvegarde et restauration
+Solde
+Solde dû
+Solde du jour
+Soldes, virements, ajustements
+Banque / caisse
+Compte bancaire
+Coordonnées bancaires
+Coordonnées bancaires sur la facture
+Virement bancaire
+Banque, titulaire, IBAN
+Meilleures ventes et marge par article
+Facture bilingue (anglais + langue de la facture)
+Facturé à
+Factures d'achat et avoirs fournisseurs
+Achats, retours, commandes, paiements sortants
+Les deux
+Couleur de la marque
+Nom de l'entreprise
+Profil de l'entreprise
+Profil, taxes, modèle de facture
+AVOIR
+Annuler
+Carte
+Espèces
+Caisse et banque
+Caisse et banque
+Compte caisse / banque
+Trésorerie
+Caisse
+Catégorie
+Changez la langue, le pays, la devise et la taxe dans les Réglages. Les factures peuvent être bilingues.
+Vérifiez les chiffres avec votre comptable avant la déclaration.
+Chèque
+Choisir une image
+Code
+Code / SKU / Code-barres
+Encaisser plus tard
+Coût
+Le coût des marchandises vendues utilise le prix d'achat actuel de chaque article.
+Prix de revient
+Pays
+Pays, devise et taxe
+Faire une vente
+Créer
+Crédit
+Avoir
+N° d'avoir
+Devise
+Solde actuel
+Personnalisé
+Client
+Clients
+Mode sombre
+Date
+Journal
+Jours de retard
+Débit
+Débit = ils vous doivent plus. Crédit = ils ont payé ou vous leur devez.
+Note de débit
+N° de note de débit
+Délai de paiement par défaut (jours)
+Taux par défaut %
+Supprimer
+Supprimer TOUS les tiers, articles, factures et réglages de cet appareil ?
+Supprimer le compte
+Supprimer toutes les données
+Tout supprimer
+Bon de livraison
+N° de bon de livraison
+Démo et réinitialisation
+Données de démo chargées
+Description
+Détails
+Rem.
+Remise %
+Remise
+Échéance
+Date d'échéance
+DEVIS
+DÉPENSE
+Modifier l'avoir
+Modifier le devis
+Modifier la dépense
+Modifier la facture
+Modifier l'encaissement
+Modifier le décaissement
+Modifier l'achat
+Modifier l'article
+Modifier le tiers
+Électricité et eau
+E-mail
+Entrées
+Devis
+N° de devis
+Devis, commandes clients, bons de livraison
+Chaque opération, avec entrées et sorties d'argent
+Dépense
+N° de dépense
+Dépenses
+Dépenses par catégorie
+Dépenses du mois
+Explorer avec des données de démo
+Remplissez l'application avec des clients, articles et factures d'exemple pour explorer chaque écran.
+Pour information : achats (HT)
+Du
+Montant total
+GST (CGST + SGST / IGST)
+Accueil
+Marge brute
+Aide
+Accueil
+Comment fonctionne BillNest
+Je leur dois
+TAXE DÉDUCTIBLE (sur achats et dépenses)
+En stock
+Installer comme application
+Facture
+Langue de la facture
+N° de facture
+Factures et avoirs
+Article
+Nom de l'article / service ou code
+Nom de l'article
+Ventes et bénéfice par article
+Articles
+Articles (CSV)
+Vous découvrez ?
+Protégez vos données
+Langue
+Langues et pays
+Mois dernier
+Grand livre
+Moins : coût des marchandises vendues
+Moins : retours sur ventes
+Charger des données de démo
+Logo
+Stock faible
+Alerte de stock faible à
+Créez un devis, puis touchez « Convertir en facture » quand le client accepte.
+Créez des factures, suivez le stock et voyez qui vous doit — sur cet appareil, même hors ligne.
+Entrées
+Entrées / sorties
+Entrées et sorties par compte
+Sorties
+Créances clients (ancienneté)
+Plus
+Virement / ajustement
+BÉNÉFICE NET
+TAXE NETTE À PAYER
+TAXE NETTE À RÉCUPÉRER
+Nom
+Net
+Ventes nettes
+Nouvel avoir
+Nouvelle note de débit
+Nouveau bon de livraison
+Nouveau devis
+Nouvelle dépense
+Nouvelle facture
+Nouvel encaissement
+Nouveau décaissement
+Nouvel achat
+Nouvelle commande fournisseur
+Nouvelle commande client
+Nouvel article
+Nouvel article — sera ajouté à votre liste
+Nouveau tiers
+Nouveau tiers — sera ajouté
+Aucune donnée pour cette période.
+Aucun article. Ajoutez les produits que vous vendez ou achetez.
+Aucun résultat
+Sans taxe
+N°
+Introuvable
+Note
+Notes
+Rien n'est envoyé en ligne. Exportez une sauvegarde chaque semaine et gardez-la par e-mail, sur le cloud ou une clé USB. Pour changer de téléphone, exportez ici et importez là-bas.
+Préfixes de numérotation
+TAXE COLLECTÉE (sur ventes)
+En compte
+En ligne / UPI
+Ouvert
+Ouvrez la facture et touchez « Encaisser », ou ajoutez un encaissement depuis la fiche client.
+Solde d'ouverture
+Le solde d'ouverture est
+Stock initial
+Facultatif
+Autre
+Autres frais (livraison, etc.)
+Taxe collectée, taxe déductible et montant dû
+En retard
+REÇU DE PAIEMENT
+BON DE DÉCAISSEMENT
+FACTURE D'ACHAT
+Payée
+Payé maintenant
+Payé à
+Partielle
+Libellé
+Tiers
+Tiers (CSV)
+Tiers
+Soldes des tiers
+Encaissement
+N° d'encaissement
+Décaissement
+N° de décaissement
+Mode de paiement
+Paiements liés
+Téléphone
+Téléphone (avec indicatif)
+Format d'impression
+Imprimez ou enregistrez en PDF, ou envoyez un message WhatsApp avec le montant dû.
+Produit (suivi du stock)
+Produits
+Bénéfice
+Compte de résultat
+Bénéfice, taxes, stock, journal et plus
+Achat
+Commande fournisseur
+N° de commande fournisseur
+N° d'achat
+Prix d'achat
+Prix d'achat (coût)
+Rapport des achats
+Achats
+Les achats ajoutent du stock et les ventes en retirent. Les retours l'inversent. Utilisez « Ajuster le stock » pour la casse ou l'inventaire.
+Achats du mois
+Qté
+Qté vendue
+Quantité (utilisez − pour réduire)
+Quantité et valeur de chaque produit
+Devis
+Devis
+Devis et commandes
+Prix
+Motif
+Reçu
+Reçu de
+Reçu maintenant
+Opérations récentes
+Remboursement reçu maintenant
+Remboursé
+Remboursé maintenant
+Supprimer la ligne
+Loyer
+Loyer, salaires, factures
+Rapport
+Rapports
+Arrondir le total
+Facture de vente
+Commande client
+N° de commande client
+Prix de vente
+Valeur de vente
+Ventes
+Ventes (HT)
+Ventes moins coût des marchandises et dépenses
+Rapport des ventes
+Ventes du mois
+Ventes — 7 derniers jours
+Comme l'application
+Enregistrer
+Enregistrer et nouveau
+Enregistrer l'ajustement
+Rechercher
+Rechercher factures, tiers, articles
+Rechercher par nom ou téléphone
+Rechercher par nom, code ou catégorie
+Rechercher par nom, numéro ou montant
+Tout voir
+Service
+Réglages
+Partager
+Tableurs
+Commencer avec BillNest
+Stock
+Historique du stock
+Résumé du stock
+Valeur du stock
+Valeur du stock (au coût)
+Sous-total
+Fournisseur
+Fournisseurs
+FACTURE
+Touchez ＋ Nouveau, puis Facture de vente. Saisissez le nom du client, ajoutez les articles et le montant payé maintenant.
+Taxe
+Libellé du n° fiscal
+Nom de la taxe
+Rapport de taxes
+Régime fiscal
+Imposable
+Base imposable
+Conditions
+Conditions et message de remerciement
+Merci pour votre confiance !
+Le rapport de taxes montre la taxe sur les ventes, la taxe sur les achats et la différence à payer.
+Thermique 80 mm
+Ils me doivent
+Ce mois-ci
+Cette page ou cet enregistrement n'existe pas.
+Ce trimestre
+Cette année
+Au
+À payer
+À recevoir
+Total
+Total des dépenses
+Total taxe déductible
+Total taxe collectée
+Transport et carburant
+Type
+Tapez DELETE pour confirmer
+Saisissez un nouveau nom ou choisissez-en un
+Unité
+Impayée
+Factures impayées selon leur retard
+TVA
+TVA / taxe sur les ventes
+Client de passage
+Portefeuille
+Bienvenue
+Rappel WhatsApp
+Où va votre argent
+Qui vous doit et à qui vous devez
+Vous paierez
+Vous recevrez
+À payer
+À recevoir
+Vos données restent sur cet appareil
+client
+dû
+ex. Al Noor Trading
+ex. Espèces déposées en banque
+ex. Abîmé, inventaire, cadeau
+ex. Compte courant
+ex. Loyer
+iPhone : Safari → Partager → Sur l'écran d'accueil. Android ou ordinateur : Chrome ou Edge → Installer.
+articles
+stock insuffisant
+tiers
+enregistrement
+enregistrements
+soldé
+fournisseur
+à payer
+à recevoir
+opérations
+dernière sauvegarde
+Ajuster le stock
+— Ajustement (ajout) —
+— Ajustement (retrait) —
+— Aucune (en compte) —
+Retour de vente
+Retour d'achat
+Factures en retard
+Modifier
+Convertir en facture
+Importer une sauvegarde
+Excel (CSV)
+Exporter une sauvegarde
+Langue de l'application
+Configurons votre entreprise
+Encaissement
+Encaisser
+Dupliquer
+Appeler
+Payer
+Décaissement
+Imprimer / PDF
+Relevé
+Vente
+Ajouter le compte
+Ajouter un article
+Ajouter un tiers
+Nouveau
+Cette action est irréversible.
+Importer cette sauvegarde ? Elle remplace les données de cet appareil.
+Aucun mouvement d'argent.
+Aucun mouvement.
+Aucun tiers. Les clients et fournisseurs apparaîtront ici.
+Aucune opération. Touchez ＋ Nouveau pour créer votre première facture.
+Rien ici pour l'instant.
+Enregistrement impossible : stockage plein ou bloqué. Exportez une sauvegarde et supprimez d'anciennes données.
+Ce fichier n'est pas une sauvegarde BillNest.
+Autre (sans taxe)
+Ce numéro est déjà utilisé
+nouvel(s) article(s) ajouté(s)
+enregistré
+Un tiers porte déjà ce nom
+Compte ajouté
+Ajoutez un nom, ou marquez-la comme entièrement payée
+Ajoutez au moins un article
+Un article porte déjà ce nom
+Sauvegarde téléchargée
+Sauvegarde restaurée
+Caméra indisponible
+Choisissez une catégorie
+Choisissez au moins un compte
+Choisissez deux comptes différents
+Réglages du pays appliqués
+Supprimé
+Saisissez un numéro valide
+Saisissez le montant
+Article enregistré
+Tiers enregistré
+Enregistré
+Stock ajusté
+Ce compte a des opérations. Il ne peut pas être supprimé.
+Cet article est utilisé dans des opérations, il ne peut donc pas être supprimé.
+Ce tiers a des opérations. Supprimez-les d'abord.
+Indiquez qui vous a payé
+Indiquez qui vous avez payé
+Supprimer ce compte ?
+Supprimer cet article ?
+Supprimer ce tiers ?
+Remplacer vos données actuelles par des données de démo ?
+Remplacer
+Importer
+Oui
+OK
+Pointez la caméra vers un code-barres
+Avoir (retour de vente)
+Note de débit (retour d'achat)
+Devis
+Facture d'achat
+Salaires
+Internet et téléphone
+Fournitures de bureau
+Marketing
+Réparations
+COMMANDE CLIENT
+COMMANDE FOURNISSEUR
+BON DE LIVRAISON
+NOTE DE DÉBIT
+Taxe sur les ventes
+RELEVÉ
+Solde à payer
+Modifier la commande fournisseur
+Modifier la commande client
+Modifier le bon de livraison
+Modifier la note de débit
+PAYÉE
+Convertie
+Retirer
+HSN / SAC / SKU
+Ajustement
+Convertir en achat
+Ouvrir la facture
+Ouvrir l'achat
+Livraison entre États (IGST)
+Autres frais
+Arrondi
+Rapport de stock
+Alerte à
+Remboursement reçu
+FACTURE DE VENTE

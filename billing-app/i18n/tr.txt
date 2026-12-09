@@ -1,0 +1,479 @@
+(etkisi yok)
+A4 / Letter
+Hesap
+Hesap adı
+Ürün ekle
+Cari ekle
+Banka hesabı ekle
+Adres
+Alış faturasına karşılık (isteğe bağlı)
+Faturaya karşılık (isteğe bağlı)
+Tümü
+Kapandı
+Tüm zamanlar
+Tüm işlemler (CSV)
+Tutar
+Vergi öncesi tutar
+Yazıyla tutar
+Tutar
+Görünüm
+Yetkili imza
+Geri
+Yedekleme ve geri yükleme
+Bakiye
+Kalan borç
+Bugünkü bakiye
+Bakiyeler, transferler, düzeltmeler
+Banka / kasa
+Banka hesabı
+Banka bilgileri
+Faturada banka bilgileri
+Banka havalesi
+Banka, hesap adı, IBAN
+En çok satanlar ve ürün başına kâr marjı
+İki dilli fatura (İngilizce + fatura dili)
+Fatura edilen
+Alış faturaları ve borç dekontları
+Alışlar, iadeler, siparişler, ödemeler
+İkisi de
+Marka rengi
+İşletme adı
+İşletme profili
+İşletme profili, vergi, fatura tasarımı
+ALACAK DEKONTU
+İptal
+Kart
+Nakit
+Kasa ve banka
+Kasa ve banka
+Kasa / banka hesabı
+Nakit akışı
+Kasadaki nakit
+Kategori
+Uygulama dilini, ülkeyi, para birimini ve vergiyi Ayarlar'dan değiştirin. Faturalar iki dilli olabilir.
+Beyan etmeden önce rakamları muhasebecinizle kontrol edin.
+Çek
+Resim seç
+Kod
+Kod / SKU / Barkod
+Parayı sonra tahsil et
+Maliyet
+Satılan malın maliyeti, her ürünün güncel alış fiyatını kullanır.
+Maliyet fiyatı
+Ülke
+Ülke, para birimi ve vergi
+Satış yap
+Yeni oluştur
+Alacak
+Alacak dekontu
+Alacak dekontu no.
+Para birimi
+Güncel bakiye
+Özel
+Müşteri
+Müşteriler
+Karanlık mod
+Tarih
+Günlük defter
+Gecikme günü
+Borç
+Borç = size daha çok borçlular. Alacak = ödediler ya da siz onlara borçlusunuz.
+Borç dekontu
+Borç dekontu no.
+Varsayılan vade (gün)
+Varsayılan oran %
+Sil
+Bu cihazdaki TÜM cariler, ürünler, faturalar ve ayarlar silinsin mi?
+Hesabı sil
+Tüm verileri sil
+Her şeyi sil
+İrsaliye
+İrsaliye no.
+Demo ve sıfırlama
+Demo verileri yüklendi
+Açıklama
+Ayrıntılar
+İsk.
+İsk. %
+İskonto
+Vade
+Vade tarihi
+TEKLİF
+GİDER
+Alacak dekontunu düzenle
+Teklifi düzenle
+Gideri düzenle
+Faturayı düzenle
+Tahsilatı düzenle
+Ödemeyi düzenle
+Alışı düzenle
+Ürünü düzenle
+Cariyi düzenle
+Elektrik ve su
+E-posta
+Kayıtlar
+Teklif
+Teklif no.
+Teklifler, satış siparişleri, irsaliyeler
+Para giriş ve çıkışıyla her işlem
+Gider
+Gider no.
+Giderler
+Kategoriye göre giderler
+Bu ayın giderleri
+Demo verileriyle keşfet
+Her ekranı keşfetmek için uygulamayı örnek müşteri, ürün ve faturalarla doldurun.
+Bilgi için: alışlar (vergi öncesi)
+Başlangıç
+Tam tutar
+GST (CGST + SGST / IGST)
+Ana sayfaya dön
+Brüt kâr
+Yardım
+Ana sayfa
+BillNest nasıl çalışır
+Ben borçluyum
+İNDİRİLECEK VERGİ (alış ve giderlerde)
+Stokta
+Uygulama olarak yükle
+Fatura
+Fatura dili
+Fatura no.
+Faturalar ve alacak dekontları
+Ürün
+Ürün / hizmet adı veya kodu
+Ürün adı
+Ürün bazında satış ve kâr
+Ürünler
+Ürünler (CSV)
+Sadece göz mü atıyorsunuz?
+Verilerinizi güvende tutun
+Dil
+Diller ve ülkeler
+Geçen ay
+Cari hesap ekstresi
+Eksi: satılan malın maliyeti
+Eksi: satış iadeleri
+Demo verilerini yükle
+Logo
+Düşük stok
+Düşük stok uyarısı
+Bir teklif oluşturun, müşteri kabul edince «Faturaya dönüştür»e dokunun.
+Fatura kesin, stoğu takip edin ve kimin size borçlu olduğunu görün — hepsi bu cihazda, çevrimdışı bile.
+Giren para
+Giren / çıkan
+Hesap başına giren ve çıkan para
+Çıkan para
+Tahsil edilecekler (yaşlandırma)
+Daha fazla
+Para aktar / düzelt
+NET KÂR
+ÖDENECEK NET VERGİ
+İADE EDİLECEK NET VERGİ
+Ad
+Net
+Net satışlar
+Yeni alacak dekontu
+Yeni borç dekontu
+Yeni irsaliye
+Yeni teklif
+Yeni gider
+Yeni fatura
+Yeni tahsilat
+Yeni ödeme
+Yeni alış
+Yeni satın alma siparişi
+Yeni satış siparişi
+Yeni ürün
+Yeni ürün — ürün listenize kaydedilecek
+Yeni cari
+Yeni cari — eklenecek
+Bu dönem için veri yok.
+Henüz ürün yok. Sattığınız veya aldığınız ürünleri ekleyin.
+Sonuç yok
+Vergisiz
+No.
+Bulunamadı
+Not
+Notlar
+Hiçbir şey yüklenmez. Her hafta yedek alın ve e-posta, bulut ya da USB bellekte saklayın. Yeni telefona geçmek için burada dışa aktarıp orada içe aktarın.
+Numara önekleri
+HESAPLANAN VERGİ (satışlarda)
+Hesaba
+Çevrimiçi / UPI
+Açık
+Faturayı açıp «Ödeme al»a dokunun veya müşteri sayfasından tahsilat ekleyin.
+Açılış bakiyesi
+Açılış bakiyesi
+Açılış stoğu
+İsteğe bağlı
+Diğer
+Diğer masraflar (teslimat vb.)
+Hesaplanan vergi, indirilecek vergi ve borcunuz
+Gecikmiş
+TAHSİLAT MAKBUZU
+TEDİYE MAKBUZU
+ALIŞ FATURASI
+Ödendi
+Şimdi ödenen
+Ödenen kişi
+Kısmi
+Açıklama
+Cariler
+Cariler (CSV)
+Cari
+Cari bakiyeleri
+Tahsilat
+Tahsilat no.
+Ödeme
+Ödeme no.
+Ödeme şekli
+Bağlı ödemeler
+Telefon
+Telefon (ülke koduyla)
+Yazdırma düzeni
+Yazdırın veya PDF olarak kaydedin ya da kalan tutarla WhatsApp mesajı gönderin.
+Ürün (stok takibi)
+Ürünler
+Kâr
+Kâr ve zarar
+Kâr, vergi, stok, günlük defter ve fazlası
+Alış
+Satın alma siparişi
+Satın alma siparişi no.
+Alış no.
+Alış fiyatı
+Alış fiyatı (maliyet)
+Alış raporu
+Alışlar
+Alışlar stoğu artırır, satışlar azaltır. İadeler bunu tersine çevirir. Hasar veya sayım için «Stoğu düzelt»i kullanın.
+Bu ayın alışları
+Miktar
+Satılan miktar
+Miktar (azaltmak için − kullanın)
+Her ürünün miktarı ve değeri
+Teklif
+Teklifler
+Teklifler ve siparişler
+Fiyat
+Neden
+Alınan
+Kimden alındı
+Şimdi alınan
+Son işlemler
+Şimdi alınan iade
+İade edilen
+Şimdi iade edilen
+Satırı kaldır
+Kira
+Kira, maaşlar, faturalar
+Rapor
+Raporlar
+Toplamı yuvarla
+Satış faturası
+Satış siparişi
+Satış siparişi no.
+Satış fiyatı
+Satış değeri
+Satışlar
+Satışlar (vergi öncesi)
+Satışlar eksi mal maliyeti ve giderler
+Satış raporu
+Bu ayın satışları
+Satışlar — son 7 gün
+Uygulamayla aynı
+Kaydet
+Kaydet ve yeni
+Düzeltmeyi kaydet
+Ara
+Fatura, cari, ürün ara
+Ad veya telefonla ara
+Ad, kod veya kategoriyle ara
+Ad, numara veya tutarla ara
+Tümünü gör
+Hizmet
+Ayarlar
+Paylaş
+Tablolar
+BillNest'i kullanmaya başla
+Stok
+Stok geçmişi
+Stok özeti
+Stok değeri
+Stok değeri (maliyetle)
+Ara toplam
+Tedarikçi
+Tedarikçiler
+VERGİ FATURASI
+＋ Yeni'ye, ardından Satış faturasına dokunun. Müşteri adını yazın, ürünleri ekleyin ve şimdi ödenen tutarı girin.
+Vergi
+Vergi no. etiketi
+Vergi adı
+Vergi raporu
+Vergi sistemi
+Vergiye tabi
+Matrah
+Koşullar
+Koşullar ve teşekkür notu
+Bizi tercih ettiğiniz için teşekkürler!
+Vergi raporu satışlardaki vergiyi, alışlardaki vergiyi ve ödemeniz gereken farkı gösterir.
+Termal 80 mm
+Bana borçlular
+Bu ay
+Bu sayfa veya kayıt yok.
+Bu çeyrek
+Bu yıl
+Bitiş
+Ödenecek
+Alınacak
+Toplam
+Toplam gider
+Toplam indirilecek vergi
+Toplam hesaplanan vergi
+Ulaşım ve yakıt
+Tür
+Onaylamak için DELETE yazın
+Yeni bir ad yazın veya seçin
+Birim
+Ödenmedi
+Gecikme süresine göre ödenmemiş faturalar
+KDV
+KDV / satış vergisi
+Peşin müşteri
+Cüzdan
+Hoş geldiniz
+WhatsApp hatırlatması
+Paranız nereye gidiyor
+Kim size borçlu, siz kime borçlusunuz
+Ödeyeceksiniz
+Alacaksınız
+Ödeyeceğiniz
+Alacağınız
+Verileriniz bu cihazda kalır
+müşteri
+vade
+örn. Al Noor Ticaret
+örn. Bankaya yatırılan nakit
+örn. Hasarlı, sayım, hediye
+örn. Vadesiz hesap
+örn. Kira
+iPhone: Safari → Paylaş → Ana Ekrana Ekle. Android veya bilgisayar: Chrome veya Edge → Yükle.
+ürün
+stok yetersiz
+cari
+kayıt
+kayıt
+kapandı
+tedarikçi
+ödenecek
+alınacak
+işlem
+son yedek
+Stoğu düzelt
+— Düzeltme (ekle) —
+— Düzeltme (çıkar) —
+— Yok (hesaba) —
+Satış iadesi
+Alış iadesi
+Gecikmiş faturalar
+Düzenle
+Faturaya dönüştür
+Yedeği içe aktar
+Excel (CSV)
+Yedeği dışa aktar
+Uygulama dili
+İşletmenizi kuralım
+Tahsilat
+Ödeme al
+Kopyala
+Ara
+Ödeme yap
+Ödeme
+Yazdır / PDF
+Ekstre
+Satış
+Hesap ekle
+Ürün ekle
+Cari ekle
+Yeni
+Bu işlem geri alınamaz.
+Bu yedek içe aktarılsın mı? Bu cihazdaki verilerin yerini alır.
+Henüz para hareketi yok.
+Henüz hareket yok.
+Henüz cari yok. Müşteriler ve tedarikçiler burada görünür.
+Henüz işlem yok. İlk faturanız için ＋ Yeni'ye dokunun.
+Burada henüz bir şey yok.
+Kaydedilemedi: depolama dolu veya engelli. Yedek alın ve eski verileri silin.
+Bu dosya bir BillNest yedeği değil.
+Diğer (vergisiz)
+Bu numara zaten kullanılıyor
+yeni ürün eklendi
+kaydedildi
+Bu adla bir cari zaten var
+Hesap eklendi
+Bir ad ekleyin veya tamamen ödendi olarak işaretleyin
+En az bir ürün ekleyin
+Bu adla bir ürün zaten var
+Yedek indirildi
+Yedek geri yüklendi
+Kamera kullanılamıyor
+Bir kategori seçin
+En az bir hesap seçin
+İki farklı hesap seçin
+Ülke ayarları uygulandı
+Silindi
+Geçerli bir numara girin
+Tutarı girin
+Ürün kaydedildi
+Cari kaydedildi
+Kaydedildi
+Stok düzeltildi
+Bu hesapta işlemler var. Silinemez.
+Bu ürün işlemlerde kullanıldığı için silinemez.
+Bu carinin işlemleri var. Önce onları silin.
+Size kimin ödediğini girin
+Kime ödediğinizi girin
+Bu hesap silinsin mi?
+Bu ürün silinsin mi?
+Bu cari silinsin mi?
+Mevcut verileriniz demo verileriyle değiştirilsin mi?
+Değiştir
+İçe aktar
+Evet
+Tamam
+Kamerayı barkoda doğrultun
+Alacak dekontu (satış iadesi)
+Borç dekontu (alış iadesi)
+Teklif
+Alış faturası
+Maaşlar
+İnternet ve telefon
+Ofis malzemeleri
+Pazarlama
+Onarımlar
+SATIŞ SİPARİŞİ
+SATIN ALMA SİPARİŞİ
+İRSALİYE
+BORÇ DEKONTU
+Satış vergisi
+EKSTRE
+Ödenecek bakiye
+Satın alma siparişini düzenle
+Satış siparişini düzenle
+İrsaliyeyi düzenle
+Borç dekontunu düzenle
+ÖDENDİ
+Dönüştürüldü
+Kaldır
+HSN / SAC / SKU
+Düzeltme
+Alışa dönüştür
+Faturayı aç
+Alışı aç
+Eyaletler arası teslimat (IGST)
+Diğer masraflar
+Yuvarlama
+Stok raporu
+Uyarı:
+Alınan iade
+SATIŞ FATURASI

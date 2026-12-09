@@ -1,0 +1,479 @@
+(tanpa efek)
+A4 / Letter
+Akun
+Nama akun
+Tambah barang
+Tambah kontak
+Tambah rekening bank
+Alamat
+Untuk tagihan pembelian (opsional)
+Untuk faktur (opsional)
+Semua
+Lunas
+Semua waktu
+Semua transaksi (CSV)
+Jumlah
+Jumlah sebelum pajak
+Jumlah terbilang
+Jml
+Tampilan
+Tanda tangan resmi
+Kembali
+Cadangan & pemulihan
+Saldo
+Sisa tagihan
+Saldo hari ini
+Saldo, transfer, penyesuaian
+Bank / kas
+Rekening bank
+Detail bank
+Detail bank di faktur
+Transfer bank
+Bank, nama rekening, IBAN
+Terlaris dan margin per barang
+Faktur dwibahasa (Inggris + bahasa faktur)
+Ditagihkan kepada
+Tagihan pembelian dan nota debit
+Pembelian, retur, pesanan, pembayaran keluar
+Keduanya
+Warna merek
+Nama usaha
+Profil usaha
+Profil usaha, pajak, desain faktur
+NOTA KREDIT
+Batal
+Kartu
+Tunai
+Kas & Bank
+Kas & bank
+Akun kas / bank
+Arus kas
+Kas di tangan
+Kategori
+Ubah bahasa, negara, mata uang, dan pajak di Pengaturan. Faktur bisa dwibahasa.
+Periksa angka dengan akuntan Anda sebelum melapor.
+Cek
+Pilih gambar
+Kode
+Kode / SKU / Barcode
+Tagih nanti
+Biaya
+Harga pokok penjualan memakai harga beli terkini tiap barang.
+Harga pokok
+Negara
+Negara, mata uang & pajak
+Buat penjualan
+Buat baru
+Kredit
+Nota kredit
+No. nota kredit
+Mata uang
+Saldo saat ini
+Kustom
+Pelanggan
+Pelanggan
+Mode gelap
+Tanggal
+Buku harian
+Hari terlambat
+Debit
+Debit = mereka berutang lebih. Kredit = mereka membayar atau Anda berutang.
+Nota debit
+No. nota debit
+Jangka waktu bayar standar (hari)
+Tarif standar %
+Hapus
+Hapus SEMUA kontak, barang, faktur, dan pengaturan di perangkat ini?
+Hapus akun
+Hapus semua data
+Hapus semuanya
+Surat jalan
+No. surat jalan
+Demo & reset
+Data demo dimuat
+Deskripsi
+Rincian
+Disk
+Disk %
+Diskon
+Jatuh tempo
+Tanggal jatuh tempo
+PENAWARAN HARGA
+PENGELUARAN
+Edit nota kredit
+Edit penawaran
+Edit pengeluaran
+Edit faktur
+Edit pembayaran masuk
+Edit pembayaran keluar
+Edit pembelian
+Edit barang
+Edit kontak
+Listrik & air
+Email
+Entri
+Penawaran
+No. penawaran
+Penawaran, pesanan penjualan, surat jalan
+Setiap transaksi, dengan uang masuk dan keluar
+Pengeluaran
+No. pengeluaran
+Pengeluaran
+Pengeluaran per kategori
+Pengeluaran bulan ini
+Coba dengan data demo
+Isi aplikasi dengan contoh pelanggan, barang, dan faktur untuk menjelajahi setiap layar.
+Sebagai referensi: pembelian (sebelum pajak)
+Dari
+Jumlah penuh
+GST (CGST + SGST / IGST)
+Ke beranda
+Laba kotor
+Bantuan
+Beranda
+Cara kerja BillNest
+Saya berutang
+PAJAK MASUKAN (atas pembelian & pengeluaran)
+Stok
+Pasang sebagai aplikasi
+Faktur
+Bahasa faktur
+No. faktur
+Faktur dan nota kredit
+Barang
+Nama barang / jasa atau kode
+Nama barang
+Penjualan & laba per barang
+Barang
+Barang (CSV)
+Hanya melihat-lihat?
+Jaga data Anda tetap aman
+Bahasa
+Bahasa dan negara
+Bulan lalu
+Buku besar
+Dikurangi: harga pokok penjualan
+Dikurangi: retur penjualan
+Muat data demo
+Logo
+Stok menipis
+Peringatan stok menipis pada
+Buat penawaran, lalu ketuk «Ubah jadi faktur» saat pelanggan setuju.
+Buat faktur, pantau stok, dan lihat siapa yang berutang — semua di perangkat ini, bahkan offline.
+Uang masuk
+Masuk / keluar
+Uang masuk dan keluar per akun
+Uang keluar
+Piutang (umur)
+Lainnya
+Pindah uang / sesuaikan
+LABA BERSIH
+PAJAK BERSIH TERUTANG
+PAJAK BERSIH LEBIH BAYAR
+Nama
+Bersih
+Penjualan bersih
+Nota kredit baru
+Nota debit baru
+Surat jalan baru
+Penawaran baru
+Pengeluaran baru
+Faktur baru
+Pembayaran masuk baru
+Pembayaran keluar baru
+Pembelian baru
+Pesanan pembelian baru
+Pesanan penjualan baru
+Barang baru
+Barang baru — akan disimpan ke daftar barang
+Kontak baru
+Kontak baru — akan ditambahkan
+Tidak ada data untuk periode ini.
+Belum ada barang. Tambahkan produk yang Anda jual atau beli.
+Tidak ditemukan
+Tanpa pajak
+No.
+Tidak ditemukan
+Catatan
+Catatan
+Tidak ada yang diunggah. Ekspor cadangan setiap minggu dan simpan di email, cloud, atau flashdisk. Untuk pindah ke ponsel baru, ekspor di sini dan impor di sana.
+Awalan nomor
+PAJAK KELUARAN (atas penjualan)
+Di akun
+Online / UPI
+Terbuka
+Buka faktur dan ketuk «Terima pembayaran», atau tambahkan pembayaran masuk dari halaman pelanggan.
+Saldo awal
+Saldo awal adalah
+Stok awal
+Opsional
+Lainnya
+Biaya lain (pengiriman dll.)
+Pajak keluaran, pajak masukan, dan yang Anda bayar
+Terlambat
+KUITANSI PEMBAYARAN
+BUKTI PENGELUARAN
+TAGIHAN PEMBELIAN
+Lunas
+Dibayar sekarang
+Dibayar kepada
+Sebagian
+Keterangan
+Kontak
+Kontak (CSV)
+Kontak
+Saldo kontak
+Pembayaran masuk
+No. pembayaran masuk
+Pembayaran keluar
+No. pembayaran keluar
+Cara bayar
+Pembayaran terkait
+Telepon
+Telepon (dengan kode negara)
+Tata letak cetak
+Cetak atau simpan sebagai PDF, atau kirim pesan WhatsApp berisi jumlah tagihan.
+Produk (lacak stok)
+Produk
+Laba
+Laba & rugi
+Laba, pajak, stok, buku harian, dan lainnya
+Pembelian
+Pesanan pembelian
+No. pesanan pembelian
+No. pembelian
+Harga beli
+Harga beli (biaya)
+Laporan pembelian
+Pembelian
+Pembelian menambah stok dan penjualan menguranginya. Retur membaliknya. Gunakan «Sesuaikan stok» untuk barang rusak atau hitung ulang.
+Pembelian bulan ini
+Jml
+Jml terjual
+Jumlah (pakai − untuk mengurangi)
+Jumlah dan nilai setiap produk
+Penawaran
+Penawaran
+Penawaran & pesanan
+Harga
+Alasan
+Diterima
+Diterima dari
+Diterima sekarang
+Transaksi terbaru
+Refund diterima sekarang
+Dikembalikan
+Dikembalikan sekarang
+Hapus baris
+Sewa
+Sewa, gaji, tagihan
+Laporan
+Laporan
+Bulatkan total
+Faktur penjualan
+Pesanan penjualan
+No. pesanan penjualan
+Harga jual
+Nilai jual
+Penjualan
+Penjualan (sebelum pajak)
+Penjualan dikurangi harga pokok dan pengeluaran
+Laporan penjualan
+Penjualan bulan ini
+Penjualan — 7 hari terakhir
+Sama dengan aplikasi
+Simpan
+Simpan & baru
+Simpan penyesuaian
+Cari
+Cari faktur, kontak, barang
+Cari nama atau telepon
+Cari nama, kode, atau kategori
+Cari nama, nomor, atau jumlah
+Lihat semua
+Jasa
+Pengaturan
+Bagikan
+Spreadsheet
+Mulai pakai BillNest
+Stok
+Riwayat stok
+Ringkasan stok
+Nilai stok
+Nilai stok (harga pokok)
+Subtotal
+Pemasok
+Pemasok
+FAKTUR PAJAK
+Ketuk ＋ Baru, lalu Faktur penjualan. Ketik nama pelanggan, tambahkan barang, dan isi jumlah yang dibayar sekarang.
+Pajak
+Label nomor pajak
+Nama pajak
+Laporan pajak
+Sistem pajak
+Kena pajak
+Dasar pengenaan pajak
+Syarat
+Syarat & ucapan terima kasih
+Terima kasih atas kepercayaan Anda!
+Laporan pajak menampilkan pajak penjualan, pajak pembelian, dan selisih yang harus Anda bayar.
+Thermal 80 mm
+Mereka berutang
+Bulan ini
+Halaman atau data ini tidak ada.
+Kuartal ini
+Tahun ini
+Sampai
+Harus dibayar
+Akan diterima
+Total
+Total pengeluaran
+Total pajak masukan
+Total pajak keluaran
+Transportasi & BBM
+Jenis
+Ketik DELETE untuk konfirmasi
+Ketik nama baru atau pilih
+Satuan
+Belum dibayar
+Faktur belum dibayar menurut keterlambatan
+PPN
+PPN / pajak penjualan
+Pelanggan umum
+Dompet digital
+Selamat datang
+Pengingat WhatsApp
+Ke mana uang Anda pergi
+Siapa berutang pada Anda dan Anda pada siapa
+Anda akan bayar
+Anda akan terima
+Harus Anda bayar
+Akan Anda terima
+Data Anda tetap di perangkat ini
+pelanggan
+jatuh tempo
+mis. Toko Al Noor
+mis. Setor tunai ke bank
+mis. Rusak, hitung ulang, hadiah
+mis. Rekening giro
+mis. Sewa
+iPhone: Safari → Bagikan → Tambah ke Layar Utama. Android atau komputer: Chrome atau Edge → Pasang.
+barang
+stok tidak cukup
+kontak
+data
+data
+lunas
+pemasok
+harus dibayar
+akan diterima
+transaksi
+cadangan terakhir
+Sesuaikan stok
+— Penyesuaian (tambah) —
+— Penyesuaian (kurangi) —
+— Tidak ada (di akun) —
+Retur penjualan
+Retur pembelian
+Faktur terlambat
+Edit
+Ubah jadi faktur
+Impor cadangan
+Excel (CSV)
+Ekspor cadangan
+Bahasa aplikasi
+Ayo siapkan usaha Anda
+Pembayaran masuk
+Terima pembayaran
+Duplikat
+Telepon
+Bayar
+Pembayaran keluar
+Cetak / PDF
+Rekening koran
+Jual
+Tambah akun
+Tambah barang
+Tambah kontak
+Baru
+Tindakan ini tidak bisa dibatalkan.
+Impor cadangan ini? Data di perangkat ini akan diganti.
+Belum ada pergerakan uang.
+Belum ada pergerakan.
+Belum ada kontak. Pelanggan dan pemasok muncul di sini.
+Belum ada transaksi. Ketuk ＋ Baru untuk membuat faktur pertama.
+Belum ada apa-apa di sini.
+Gagal menyimpan: penyimpanan penuh atau diblokir. Ekspor cadangan dan hapus data lama.
+File ini bukan cadangan BillNest.
+Lainnya (tanpa pajak)
+Nomor ini sudah dipakai
+barang baru ditambahkan
+tersimpan
+Kontak dengan nama ini sudah ada
+Akun ditambahkan
+Tambahkan nama, atau tandai lunas penuh
+Tambahkan minimal satu barang
+Barang dengan nama ini sudah ada
+Cadangan diunduh
+Cadangan dipulihkan
+Kamera tidak tersedia
+Pilih kategori
+Pilih minimal satu akun
+Pilih dua akun berbeda
+Pengaturan negara diterapkan
+Dihapus
+Masukkan nomor yang valid
+Masukkan jumlah
+Barang disimpan
+Kontak disimpan
+Tersimpan
+Stok disesuaikan
+Akun ini punya transaksi. Tidak bisa dihapus.
+Barang ini dipakai dalam transaksi, jadi tidak bisa dihapus.
+Kontak ini punya transaksi. Hapus dulu transaksinya.
+Isi siapa yang membayar Anda
+Isi siapa yang Anda bayar
+Hapus akun ini?
+Hapus barang ini?
+Hapus kontak ini?
+Ganti data Anda saat ini dengan data demo?
+Ganti
+Impor
+Ya
+OK
+Arahkan kamera ke barcode
+Nota kredit (retur penjualan)
+Nota debit (retur pembelian)
+Penawaran harga
+Tagihan pembelian
+Gaji
+Internet & telepon
+Perlengkapan kantor
+Pemasaran
+Perbaikan
+PESANAN PENJUALAN
+PESANAN PEMBELIAN
+SURAT JALAN
+NOTA DEBIT
+Pajak penjualan
+REKENING KORAN
+Saldo yang harus dibayar
+Edit pesanan pembelian
+Edit pesanan penjualan
+Edit surat jalan
+Edit nota debit
+LUNAS
+Diubah
+Hapus
+HSN / SAC / SKU
+Penyesuaian
+Ubah jadi pembelian
+Buka faktur
+Buka pembelian
+Pasokan antarnegara bagian (IGST)
+Biaya lain
+Pembulatan
+Laporan stok
+Peringatan pada
+Refund diterima
+FAKTUR PENJUALAN

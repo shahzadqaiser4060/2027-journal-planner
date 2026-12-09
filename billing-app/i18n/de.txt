@@ -1,0 +1,479 @@
+(keine Wirkung)
+A4 / Letter
+Konto
+Kontoname
+Artikel hinzufügen
+Kontakt hinzufügen
+Bankkonto hinzufügen
+Adresse
+Zu Eingangsrechnung (optional)
+Zu Rechnung (optional)
+Alle
+Ausgeglichen
+Gesamter Zeitraum
+Alle Buchungen (CSV)
+Betrag
+Betrag netto
+Betrag in Worten
+Betr.
+Darstellung
+Unterschrift
+Zurück
+Sicherung & Wiederherstellung
+Saldo
+Offener Betrag
+Saldo heute
+Salden, Umbuchungen, Korrekturen
+Bank / Kasse
+Bankkonto
+Bankverbindung
+Bankverbindung auf der Rechnung
+Überweisung
+Bank, Kontoinhaber, IBAN
+Bestseller und Marge pro Artikel
+Zweisprachige Rechnung (Englisch + Rechnungssprache)
+Rechnung an
+Eingangsrechnungen und Lastschriften
+Einkäufe, Rücksendungen, Bestellungen, Zahlungsausgänge
+Beide
+Markenfarbe
+Firmenname
+Firmenprofil
+Firmenprofil, Steuern, Rechnungsdesign
+GUTSCHRIFT
+Abbrechen
+Karte
+Bar
+Kasse & Bank
+Kasse & Bank
+Kassen- / Bankkonto
+Cashflow
+Kasse
+Kategorie
+Ändern Sie Sprache, Land, Währung und Steuer in den Einstellungen. Rechnungen können zweisprachig sein.
+Prüfen Sie die Zahlen vor der Abgabe mit Ihrem Steuerberater.
+Scheck
+Bild wählen
+Code
+Code / SKU / Barcode
+Später kassieren
+Kosten
+Der Wareneinsatz nutzt den aktuellen Einkaufspreis jedes Artikels.
+Einstandspreis
+Land
+Land, Währung & Steuer
+Verkauf erfassen
+Neu erstellen
+Haben
+Gutschrift
+Gutschrift-Nr.
+Währung
+Aktueller Saldo
+Benutzerdefiniert
+Kunde
+Kunden
+Dunkelmodus
+Datum
+Journal
+Tage überfällig
+Soll
+Soll = sie schulden Ihnen mehr. Haben = sie haben bezahlt oder Sie schulden ihnen.
+Lastschrift
+Lastschrift-Nr.
+Standard-Zahlungsziel (Tage)
+Standardsatz %
+Löschen
+ALLE Kontakte, Artikel, Rechnungen und Einstellungen auf diesem Gerät löschen?
+Konto löschen
+Alle Daten löschen
+Alles löschen
+Lieferschein
+Lieferschein-Nr.
+Demo & Zurücksetzen
+Demodaten geladen
+Beschreibung
+Details
+Rab.
+Rabatt %
+Rabatt
+Fällig
+Fälligkeitsdatum
+ANGEBOT
+AUSGABE
+Gutschrift bearbeiten
+Angebot bearbeiten
+Ausgabe bearbeiten
+Rechnung bearbeiten
+Zahlungseingang bearbeiten
+Zahlungsausgang bearbeiten
+Einkauf bearbeiten
+Artikel bearbeiten
+Kontakt bearbeiten
+Strom & Wasser
+E-Mail
+Einträge
+Angebot
+Angebots-Nr.
+Angebote, Aufträge, Lieferscheine
+Jede Buchung mit Geldein- und -ausgang
+Ausgabe
+Ausgaben-Nr.
+Ausgaben
+Ausgaben nach Kategorie
+Ausgaben diesen Monat
+Mit Demodaten erkunden
+Füllen Sie die App mit Beispielkunden, -artikeln und -rechnungen, um jede Ansicht zu erkunden.
+Zur Info: Einkäufe (netto)
+Von
+Voller Betrag
+GST (CGST + SGST / IGST)
+Zur Startseite
+Rohgewinn
+Hilfe
+Start
+So funktioniert BillNest
+Ich schulde ihnen
+VORSTEUER (auf Einkäufe & Ausgaben)
+Auf Lager
+Als App installieren
+Rechnung
+Rechnungssprache
+Rechnungs-Nr.
+Rechnungen und Gutschriften
+Artikel
+Artikel- / Leistungsname oder Code
+Artikelname
+Umsatz & Gewinn pro Artikel
+Artikel
+Artikel (CSV)
+Nur umsehen?
+Schützen Sie Ihre Daten
+Sprache
+Sprachen und Länder
+Letzter Monat
+Kontoauszug
+Abzüglich: Wareneinsatz
+Abzüglich: Rücksendungen
+Demodaten laden
+Logo
+Niedriger Bestand
+Warnung bei Bestand unter
+Erstellen Sie ein Angebot und tippen Sie auf „In Rechnung umwandeln“, wenn der Kunde zustimmt.
+Rechnungen schreiben, Bestand verfolgen und sehen, wer Ihnen etwas schuldet — alles auf diesem Gerät, auch offline.
+Eingang
+Ein- / Ausgang
+Ein- und Ausgänge pro Konto
+Ausgang
+Offene Forderungen (nach Alter)
+Mehr
+Umbuchen / korrigieren
+NETTOGEWINN
+STEUERZAHLLAST
+STEUERERSTATTUNG
+Name
+Netto
+Nettoumsatz
+Neue Gutschrift
+Neue Lastschrift
+Neuer Lieferschein
+Neues Angebot
+Neue Ausgabe
+Neue Rechnung
+Neuer Zahlungseingang
+Neuer Zahlungsausgang
+Neuer Einkauf
+Neue Bestellung
+Neuer Auftrag
+Neuer Artikel
+Neuer Artikel — wird in Ihrer Artikelliste gespeichert
+Neuer Kontakt
+Neuer Kontakt — wird hinzugefügt
+Keine Daten für diesen Zeitraum.
+Noch keine Artikel. Fügen Sie Produkte hinzu, die Sie verkaufen oder einkaufen.
+Keine Treffer
+Keine Steuer
+Nr.
+Nicht gefunden
+Notiz
+Notizen
+Nichts wird hochgeladen. Exportieren Sie jede Woche eine Sicherung und bewahren Sie sie per E-Mail, in der Cloud oder auf einem USB-Stick auf. Für ein neues Handy hier exportieren und dort importieren.
+Nummernpräfixe
+UMSATZSTEUER (auf Verkäufe)
+Auf Konto
+Online / UPI
+Offen
+Öffnen Sie die Rechnung und tippen Sie auf „Zahlung erhalten“, oder erfassen Sie einen Zahlungseingang auf der Kundenseite.
+Anfangssaldo
+Anfangssaldo ist
+Anfangsbestand
+Optional
+Sonstiges
+Weitere Kosten (Lieferung usw.)
+Umsatzsteuer, Vorsteuer und Ihre Zahllast
+Überfällig
+ZAHLUNGSBELEG
+AUSZAHLUNGSBELEG
+EINGANGSRECHNUNG
+Bezahlt
+Jetzt bezahlt
+Bezahlt an
+Teilweise
+Position
+Kontakte
+Kontakte (CSV)
+Kontakt
+Kontaktsalden
+Zahlungseingang
+Zahlungseingang-Nr.
+Zahlungsausgang
+Zahlungsausgang-Nr.
+Zahlungsart
+Zugehörige Zahlungen
+Telefon
+Telefon (mit Ländervorwahl)
+Drucklayout
+Drucken oder als PDF speichern, oder eine WhatsApp-Nachricht mit dem offenen Betrag senden.
+Produkt (Bestand führen)
+Produkte
+Gewinn
+Gewinn & Verlust
+Gewinn, Steuern, Bestand, Journal und mehr
+Einkauf
+Bestellung
+Bestell-Nr.
+Einkaufs-Nr.
+Einkaufspreis
+Einkaufspreis (Kosten)
+Einkaufsbericht
+Einkäufe
+Einkäufe erhöhen den Bestand, Verkäufe verringern ihn. Rücksendungen kehren das um. Nutzen Sie „Bestand korrigieren“ für Schäden oder Inventur.
+Einkäufe diesen Monat
+Menge
+Verkaufte Menge
+Menge (− zum Verringern)
+Menge und Wert jedes Produkts
+Angebot
+Angebote
+Angebote & Aufträge
+Preis
+Grund
+Erhalten
+Erhalten von
+Jetzt erhalten
+Letzte Buchungen
+Erstattung jetzt erhalten
+Erstattet
+Jetzt erstattet
+Zeile entfernen
+Miete
+Miete, Gehälter, Rechnungen
+Bericht
+Berichte
+Gesamtbetrag runden
+Verkaufsrechnung
+Auftrag
+Auftrags-Nr.
+Verkaufspreis
+Verkaufswert
+Verkäufe
+Umsatz (netto)
+Umsatz minus Wareneinsatz und Ausgaben
+Umsatzbericht
+Umsatz diesen Monat
+Umsatz — letzte 7 Tage
+Wie die App
+Speichern
+Speichern & neu
+Korrektur speichern
+Suchen
+Rechnungen, Kontakte, Artikel suchen
+Nach Name oder Telefon suchen
+Nach Name, Code oder Kategorie suchen
+Nach Name, Nummer oder Betrag suchen
+Alle anzeigen
+Leistung
+Einstellungen
+Teilen
+Tabellen
+BillNest starten
+Bestand
+Bestandsverlauf
+Bestandsübersicht
+Lagerwert
+Lagerwert (zu Kosten)
+Zwischensumme
+Lieferant
+Lieferanten
+RECHNUNG
+Tippen Sie auf ＋ Neu und dann auf Verkaufsrechnung. Geben Sie den Kundennamen ein, fügen Sie Artikel hinzu und erfassen Sie den bereits bezahlten Betrag.
+Steuer
+Bezeichnung der Steuer-ID
+Steuername
+Steuerbericht
+Steuersystem
+Steuerpflichtig
+Bemessungsgrundlage
+Bedingungen
+Bedingungen & Dankeszeile
+Vielen Dank für Ihren Auftrag!
+Der Steuerbericht zeigt die Steuer auf Verkäufe, auf Einkäufe und die Differenz, die Sie schulden.
+Thermo 80 mm
+Sie schulden mir
+Dieser Monat
+Diese Seite oder dieser Eintrag existiert nicht.
+Dieses Quartal
+Dieses Jahr
+Bis
+Zu zahlen
+Zu erhalten
+Gesamt
+Ausgaben gesamt
+Vorsteuer gesamt
+Umsatzsteuer gesamt
+Transport & Kraftstoff
+Typ
+Zum Bestätigen DELETE eingeben
+Neuen Namen eingeben oder auswählen
+Einheit
+Unbezahlt
+Unbezahlte Rechnungen nach Verzug
+MwSt.
+MwSt. / Umsatzsteuer
+Laufkunde
+Wallet
+Willkommen
+WhatsApp-Erinnerung
+Wohin Ihr Geld geht
+Wer Ihnen schuldet und wem Sie schulden
+Sie zahlen
+Sie erhalten
+Sie zahlen
+Sie erhalten
+Ihre Daten bleiben auf diesem Gerät
+Kunde
+fällig
+z. B. Al Noor Handel
+z. B. Bargeld bei der Bank eingezahlt
+z. B. Beschädigt, Inventur, Geschenk
+z. B. Girokonto
+z. B. Miete
+iPhone: Safari → Teilen → Zum Home-Bildschirm. Android oder Computer: Chrome oder Edge → Installieren.
+Artikel
+Bestand reicht nicht
+Kontakte
+Eintrag
+Einträge
+ausgeglichen
+Lieferant
+zu zahlen
+zu erhalten
+Buchungen
+letzte Sicherung
+Bestand korrigieren
+— Korrektur (hinzufügen) —
+— Korrektur (abziehen) —
+— Keine (auf Konto) —
+Verkaufsrücksendung
+Einkaufsrücksendung
+Überfällige Rechnungen
+Bearbeiten
+In Rechnung umwandeln
+Sicherung importieren
+Excel (CSV)
+Sicherung exportieren
+App-Sprache
+Richten wir Ihr Unternehmen ein
+Zahlungseingang
+Zahlung erhalten
+Duplizieren
+Anrufen
+Zahlung leisten
+Zahlungsausgang
+Drucken / PDF
+Kontoauszug
+Verkauf
+Konto hinzufügen
+Artikel hinzufügen
+Kontakt hinzufügen
+Neu
+Dies kann nicht rückgängig gemacht werden.
+Diese Sicherung importieren? Sie ersetzt die Daten auf diesem Gerät.
+Noch keine Geldbewegungen.
+Noch keine Bewegungen.
+Noch keine Kontakte. Kunden und Lieferanten erscheinen hier.
+Noch keine Buchungen. Tippen Sie auf ＋ Neu für Ihre erste Rechnung.
+Hier ist noch nichts.
+Speichern nicht möglich: Speicher voll oder gesperrt. Exportieren Sie eine Sicherung und löschen Sie alte Daten.
+Diese Datei ist keine BillNest-Sicherung.
+Sonstiges (keine Steuer)
+Diese Nummer ist bereits vergeben
+neue(r) Artikel hinzugefügt
+gespeichert
+Ein Kontakt mit diesem Namen existiert bereits
+Konto hinzugefügt
+Namen eingeben oder als vollständig bezahlt markieren
+Mindestens einen Artikel hinzufügen
+Ein Artikel mit diesem Namen existiert bereits
+Sicherung heruntergeladen
+Sicherung wiederhergestellt
+Kamera nicht verfügbar
+Kategorie wählen
+Mindestens ein Konto wählen
+Zwei verschiedene Konten wählen
+Ländereinstellungen übernommen
+Gelöscht
+Gültige Nummer eingeben
+Betrag eingeben
+Artikel gespeichert
+Kontakt gespeichert
+Gespeichert
+Bestand korrigiert
+Dieses Konto hat Buchungen. Es kann nicht gelöscht werden.
+Dieser Artikel wird in Buchungen verwendet und kann daher nicht gelöscht werden.
+Dieser Kontakt hat Buchungen. Löschen Sie diese zuerst.
+Geben Sie an, wer Sie bezahlt hat
+Geben Sie an, wen Sie bezahlt haben
+Dieses Konto löschen?
+Diesen Artikel löschen?
+Diesen Kontakt löschen?
+Aktuelle Daten durch Demodaten ersetzen?
+Ersetzen
+Importieren
+Ja
+OK
+Richten Sie die Kamera auf einen Barcode
+Gutschrift (Verkaufsrücksendung)
+Lastschrift (Einkaufsrücksendung)
+Angebot
+Eingangsrechnung
+Gehälter
+Internet & Telefon
+Büromaterial
+Marketing
+Reparaturen
+AUFTRAGSBESTÄTIGUNG
+BESTELLUNG
+LIEFERSCHEIN
+LASTSCHRIFT
+Umsatzsteuer
+KONTOAUSZUG
+Zu zahlender Saldo
+Bestellung bearbeiten
+Auftrag bearbeiten
+Lieferschein bearbeiten
+Lastschrift bearbeiten
+BEZAHLT
+Umgewandelt
+Entfernen
+HSN / SAC / SKU
+Korrektur
+In Einkauf umwandeln
+Rechnung öffnen
+Einkauf öffnen
+Zwischenstaatliche Lieferung (IGST)
+Weitere Kosten
+Rundung
+Bestandsbericht
+Warnung bei
+Erstattung erhalten
+VERKAUFSRECHNUNG

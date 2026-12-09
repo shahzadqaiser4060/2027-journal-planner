@@ -1,0 +1,479 @@
+(no effect)
+A4 / Letter
+Account
+Account name
+Add Item
+Add Party
+Add bank account
+Address
+Against bill (optional)
+Against invoice (optional)
+All
+All settled
+All time
+All transactions (CSV)
+Amount
+Amount before tax
+Amount in words
+Amt
+Appearance
+Authorised signatory
+Back
+Backup & restore
+Balance
+Balance due
+Balance today
+Balances, transfers, adjustments
+Bank / cash
+Bank account
+Bank details
+Bank details on invoice
+Bank transfer
+Bank, account name, IBAN
+Best sellers and margin per item
+Bilingual invoice (English + invoice language)
+Bill to
+Bills and debit notes
+Bills, returns, orders, payments out
+Both
+Brand colour
+Business name
+Business profile
+Business profile, tax, invoice design
+CREDIT NOTE
+Cancel
+Card
+Cash
+Cash & Bank
+Cash & bank
+Cash / bank account
+Cash flow
+Cash in hand
+Category
+Change the app language, country, currency and tax in Settings. Invoices can be bilingual.
+Check figures with your accountant before filing.
+Cheque
+Choose image
+Code
+Code / SKU / Barcode
+Collect money later
+Cost
+Cost of goods sold uses each item’s current purchase price.
+Cost price
+Country
+Country, currency & tax
+Create a sale
+Create new
+Credit
+Credit Note
+Credit Note no.
+Currency
+Current balance
+Custom
+Customer
+Customers
+Dark mode
+Date
+Day book
+Days late
+Debit
+Debit = they owe you more. Credit = they paid or you owe them.
+Debit Note
+Debit Note no.
+Default payment terms (days)
+Default rate %
+Delete
+Delete ALL parties, items, invoices and settings on this device?
+Delete account
+Delete all data
+Delete everything
+Delivery Note
+Delivery Note no.
+Demo & reset
+Demo data loaded
+Description
+Details
+Disc
+Disc %
+Discount
+Due
+Due date
+ESTIMATE / QUOTATION
+EXPENSE
+Edit Credit Note
+Edit Estimate
+Edit Expense
+Edit Invoice
+Edit Payment In
+Edit Payment Out
+Edit Purchase
+Edit item
+Edit party
+Electricity & Water
+Email
+Entries
+Estimate
+Estimate no.
+Estimates, sale orders, delivery notes
+Every transaction, with money in and out
+Expense
+Expense no.
+Expenses
+Expenses by category
+Expenses this month
+Explore with demo data
+Fill the app with sample customers, items and invoices so you can explore every screen.
+For reference: purchases (before tax)
+From
+Full amount
+GST (CGST + SGST / IGST)
+Go home
+Gross profit
+Help
+Home
+How BillNest works
+I owe them
+INPUT TAX (on purchases & expenses)
+In stock
+Install as an app
+Invoice
+Invoice language
+Invoice no.
+Invoices and credit notes
+Item
+Item / service name or code
+Item name
+Item-wise sales & profit
+Items
+Items (CSV)
+Just looking?
+Keep your data safe
+Language
+Languages and countries
+Last month
+Ledger
+Less: cost of goods sold
+Less: sales returns
+Load demo data
+Logo
+Low stock
+Low stock alert at
+Make an Estimate, then tap Convert to Invoice when the customer agrees.
+Make invoices, track stock, and see who owes you — all on this device, even offline.
+Money in
+Money in / out
+Money in and out per account
+Money out
+Money to receive (aging)
+More
+Move money / adjust
+NET PROFIT
+NET TAX PAYABLE
+NET TAX REFUNDABLE
+Name
+Net
+Net sales
+New Credit Note
+New Debit Note
+New Delivery Note
+New Estimate
+New Expense
+New Invoice
+New Payment In
+New Payment Out
+New Purchase
+New Purchase Order
+New Sale Order
+New item
+New item — will be saved to your items list
+New party
+New party — will be added
+No data for this period.
+No items yet. Add products you sell or buy.
+No matches
+No tax
+No.
+Not found
+Note
+Notes
+Nothing is uploaded. Export a backup every week and keep it in email, cloud storage or a USB drive. To move to a new phone, export here and import there.
+Number prefixes
+OUTPUT TAX (on sales)
+On account
+Online / UPI
+Open
+Open the invoice and tap Receive payment, or add a Payment In from the customer page.
+Opening balance
+Opening balance is
+Opening stock
+Optional
+Other
+Other charges (delivery etc.)
+Output tax, input tax and what you owe
+Overdue
+PAYMENT RECEIPT
+PAYMENT VOUCHER
+PURCHASE BILL
+Paid
+Paid now
+Paid to
+Partial
+Particulars
+Parties
+Parties (CSV)
+Party
+Party balances
+Payment In
+Payment In no.
+Payment Out
+Payment Out no.
+Payment mode
+Payments against this
+Phone
+Phone (with country code)
+Print layout
+Print or save as PDF, or send a WhatsApp message with the amount due.
+Product (track stock)
+Products
+Profit
+Profit & loss
+Profit, tax, stock, day book and more
+Purchase
+Purchase Order
+Purchase Order no.
+Purchase no.
+Purchase price
+Purchase price (cost)
+Purchase report
+Purchases
+Purchases add stock and sales remove it. Returns reverse it. Use Adjust stock for damage or counts.
+Purchases this month
+Qty
+Qty sold
+Quantity (use − to reduce)
+Quantity and value of every product
+Quotation
+Quotations
+Quotations & orders
+Rate
+Reason
+Received
+Received from
+Received now
+Recent transactions
+Refund received now
+Refunded
+Refunded now
+Remove line
+Rent
+Rent, salaries, bills
+Report
+Reports
+Round off total
+Sale Invoice
+Sale Order
+Sale Order no.
+Sale price
+Sale value
+Sales
+Sales (before tax)
+Sales minus cost of goods and expenses
+Sales report
+Sales this month
+Sales — last 7 days
+Same as app
+Save
+Save & new
+Save adjustment
+Search
+Search invoices, parties, items
+Search name or phone
+Search name, code or category
+Search name, number or amount
+See all
+Service
+Settings
+Share
+Spreadsheets
+Start using BillNest
+Stock
+Stock history
+Stock summary
+Stock value
+Stock value (at cost)
+Subtotal
+Supplier
+Suppliers
+TAX INVOICE
+Tap ＋ New, then Sale Invoice. Type the customer name, add items, and enter how much was paid now.
+Tax
+Tax ID label
+Tax name
+Tax report
+Tax system
+Taxable
+Taxable value
+Terms
+Terms & thank-you note
+Thank you for your business!
+The Tax report shows tax on sales, tax on purchases, and the difference you owe.
+Thermal 80mm
+They owe me
+This month
+This page or record does not exist.
+This quarter
+This year
+To
+To pay
+To receive
+Total
+Total expenses
+Total input tax
+Total output tax
+Transport & Fuel
+Type
+Type DELETE to confirm
+Type a new name or pick one
+Unit
+Unpaid
+Unpaid invoices by how late they are
+VAT
+VAT / Sales tax
+Walk-in customer
+Wallet
+Welcome
+WhatsApp reminder
+Where your money goes
+Who owes you and whom you owe
+You will pay
+You will receive
+You'll pay
+You'll receive
+Your data stays on this device
+customer
+due
+e.g. Al Noor Trading
+e.g. Cash deposited to bank
+e.g. Damaged, counted, gift
+e.g. Emirates NBD Current
+e.g. Rent
+iPhone: Safari → Share → Add to Home Screen. Android or computer: Chrome or Edge → Install.
+items
+not enough stock
+parties
+record
+records
+settled
+supplier
+to pay
+to receive
+transactions
+last backup
+Adjust stock
+— Adjustment (add) —
+— Adjustment (remove) —
+— None (on account) —
+Sale return
+Purchase return
+Overdue invoices
+Edit
+Convert to Invoice
+Import backup
+Excel (CSV)
+Export backup
+App language
+Let's set up your business
+Payment in
+Receive payment
+Duplicate
+Call
+Make payment
+Payment out
+Print / PDF
+Statement
+Sale
+Add account
+Add item
+Add party
+New
+This cannot be undone.
+Import this backup? It replaces the data on this device.
+No money movements yet.
+No movements yet.
+No parties yet. Customers and suppliers appear here.
+No transactions yet. Tap ＋ New to create your first invoice.
+Nothing here yet.
+Could not save: device storage is full or blocked. Export a backup and remove old data.
+This file is not a BillNest backup.
+Other (no tax)
+This number is already used
+new item(s) added
+saved
+A party with this name already exists
+Account added
+Add a name, or mark it as fully paid
+Add at least one item
+An item with this name already exists
+Backup downloaded
+Backup restored
+Camera not available
+Choose a category
+Choose at least one account
+Choose two different accounts
+Country settings applied
+Deleted
+Enter a valid number
+Enter the amount
+Item saved
+Party saved
+Saved
+Stock adjusted
+This account has transactions. It cannot be deleted.
+This item is used in transactions, so it cannot be deleted.
+This party has transactions. Delete those first.
+Enter who paid you
+Enter who you paid
+Delete this account?
+Delete this item?
+Delete this party?
+Replace your current data with demo data?
+Replace
+Import
+Yes
+OK
+Point the camera at a barcode
+Credit Note (Sale Return)
+Debit Note (Purchase Return)
+Estimate / Quotation
+Purchase Bill
+Salaries
+Internet & Phone
+Office Supplies
+Marketing
+Repairs
+SALE ORDER
+PURCHASE ORDER
+DELIVERY NOTE
+DEBIT NOTE
+Sales Tax
+STATEMENT
+Balance payable
+Edit Purchase Order
+Edit Sale Order
+Edit Delivery Note
+Edit Debit Note
+PAID
+Converted
+Remove
+HSN / SAC / SKU
+Adjustment
+Convert to Purchase
+Open Invoice
+Open Purchase
+Inter-state supply (charge IGST)
+Other charges
+Round off
+Stock report
+Alert at
+Refund received
+SALE INVOICE

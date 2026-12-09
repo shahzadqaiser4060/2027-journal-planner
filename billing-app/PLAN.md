@@ -261,3 +261,23 @@ Install the reference app and note, for each item below, how many taps it takes 
 | `index.html` | The whole app |
 | `manifest.webmanifest`, `sw.js`, `icon*.png`, `icon.svg` | Install as an app and work offline |
 | `PLAN.md` | This document |
+
+---
+
+## Global edition (built)
+
+Goal: one app for every country, not one per country.
+
+- **Countries:** ~244 countries and territories. Picking one sets its currency and its tax preset: name, rate and tax-ID label. Examples: UAE VAT 5% TRN, Saudi Arabia VAT 15%, India GST 18% (CGST+SGST/IGST), Pakistan Sales Tax 18%, Germany USt 19%, Japan 消費税 10%. "Other" means no tax. Every preset can be edited.
+- **Currencies:** every ISO currency the browser knows (~160+), with local names and the correct decimals (JPY has 0, KWD/BHD/OMR have 3).
+- **Languages (12 + English):** Arabic, Urdu, Hindi, Bengali, French, Spanish, Portuguese, German, Turkish, Indonesian, Russian, Chinese. Arabic and Urdu use a full right-to-left layout. On first start the app picks the phone's language.
+- **Invoice language:** separate from the app language. Optional **bilingual invoices** (e.g. "Total / الإجمالي"), as needed for UAE/KSA tax invoices.
+- Numbers and dates are formatted for the chosen country. Country and currency names appear in the user's language.
+- Translations live in `i18n/*.txt` (one phrase per line, aligned to `keys.txt`). Run `python3 i18n/build.py` to embed them.
+
+### Next for global
+1. More languages: Farsi, Swahili, Tagalog, Thai, Vietnamese, Malay, Italian, Japanese, Korean, Tamil, Marathi, Nepali, Polish, Dutch.
+2. Foreign-currency invoices per transaction, with an exchange rate and a realized FX gain/loss.
+3. Country e-invoicing: KSA ZATCA QR (phase 1), India e-way bill/e-invoice IRN, EU Peppol, Mexico CFDI, and others.
+4. Have local accountants verify the tax presets. Rates change, so ship them as remote config.
+5. Professional review of the translations, plus a "suggest better translation" button.

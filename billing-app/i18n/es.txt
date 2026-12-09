@@ -1,0 +1,479 @@
+(sin efecto)
+A4 / Carta
+Cuenta
+Nombre de la cuenta
+Añadir artículo
+Añadir contacto
+Añadir cuenta bancaria
+Dirección
+Contra factura de compra (opcional)
+Contra factura (opcional)
+Todo
+Saldado
+Todo el periodo
+Todas las transacciones (CSV)
+Importe
+Importe antes de impuestos
+Importe en letras
+Imp.
+Apariencia
+Firma autorizada
+Atrás
+Copia de seguridad y restauración
+Saldo
+Saldo pendiente
+Saldo de hoy
+Saldos, transferencias, ajustes
+Banco / caja
+Cuenta bancaria
+Datos bancarios
+Datos bancarios en la factura
+Transferencia bancaria
+Banco, titular, IBAN
+Más vendidos y margen por artículo
+Factura bilingüe (inglés + idioma de la factura)
+Facturar a
+Facturas de compra y notas de débito
+Compras, devoluciones, pedidos, pagos realizados
+Ambos
+Color de la marca
+Nombre del negocio
+Perfil del negocio
+Perfil, impuestos, diseño de factura
+NOTA DE CRÉDITO
+Cancelar
+Tarjeta
+Efectivo
+Caja y banco
+Caja y banco
+Cuenta de caja / banco
+Flujo de caja
+Efectivo en caja
+Categoría
+Cambia el idioma, país, moneda e impuesto en Ajustes. Las facturas pueden ser bilingües.
+Revisa las cifras con tu contador antes de declarar.
+Cheque
+Elegir imagen
+Código
+Código / SKU / Código de barras
+Cobrar más tarde
+Costo
+El costo de ventas usa el precio de compra actual de cada artículo.
+Precio de costo
+País
+País, moneda e impuesto
+Hacer una venta
+Crear nuevo
+Crédito
+Nota de crédito
+N.º de nota de crédito
+Moneda
+Saldo actual
+Personalizado
+Cliente
+Clientes
+Modo oscuro
+Fecha
+Libro diario
+Días de retraso
+Débito
+Débito = te deben más. Crédito = pagaron o tú les debes.
+Nota de débito
+N.º de nota de débito
+Plazo de pago predeterminado (días)
+Tasa predeterminada %
+Eliminar
+¿Eliminar TODOS los contactos, artículos, facturas y ajustes de este dispositivo?
+Eliminar cuenta
+Eliminar todos los datos
+Eliminar todo
+Nota de entrega
+N.º de nota de entrega
+Demo y restablecer
+Datos de demostración cargados
+Descripción
+Detalles
+Desc.
+Desc. %
+Descuento
+Vence
+Fecha de vencimiento
+PRESUPUESTO / COTIZACIÓN
+GASTO
+Editar nota de crédito
+Editar presupuesto
+Editar gasto
+Editar factura
+Editar cobro
+Editar pago
+Editar compra
+Editar artículo
+Editar contacto
+Electricidad y agua
+Correo electrónico
+Registros
+Presupuesto
+N.º de presupuesto
+Presupuestos, pedidos de venta, notas de entrega
+Cada transacción, con entradas y salidas de dinero
+Gasto
+N.º de gasto
+Gastos
+Gastos por categoría
+Gastos de este mes
+Explorar con datos de demostración
+Llena la app con clientes, artículos y facturas de ejemplo para explorar cada pantalla.
+Referencia: compras (antes de impuestos)
+Desde
+Importe total
+GST (CGST + SGST / IGST)
+Ir al inicio
+Beneficio bruto
+Ayuda
+Inicio
+Cómo funciona BillNest
+Yo les debo
+IMPUESTO SOPORTADO (en compras y gastos)
+En stock
+Instalar como app
+Factura
+Idioma de la factura
+N.º de factura
+Facturas y notas de crédito
+Artículo
+Nombre del artículo / servicio o código
+Nombre del artículo
+Ventas y beneficio por artículo
+Artículos
+Artículos (CSV)
+¿Solo mirando?
+Protege tus datos
+Idioma
+Idiomas y países
+Mes pasado
+Libro mayor
+Menos: costo de ventas
+Menos: devoluciones de ventas
+Cargar datos de demostración
+Logotipo
+Stock bajo
+Alerta de stock bajo en
+Crea un presupuesto y toca «Convertir en factura» cuando el cliente acepte.
+Haz facturas, controla el stock y mira quién te debe — todo en este dispositivo, incluso sin conexión.
+Entradas
+Entradas / salidas
+Entradas y salidas por cuenta
+Salidas
+Por cobrar (antigüedad)
+Más
+Mover dinero / ajustar
+BENEFICIO NETO
+IMPUESTO NETO A PAGAR
+IMPUESTO NETO A DEVOLVER
+Nombre
+Neto
+Ventas netas
+Nueva nota de crédito
+Nueva nota de débito
+Nueva nota de entrega
+Nuevo presupuesto
+Nuevo gasto
+Nueva factura
+Nuevo cobro
+Nuevo pago
+Nueva compra
+Nueva orden de compra
+Nuevo pedido de venta
+Nuevo artículo
+Nuevo artículo — se guardará en tu lista de artículos
+Nuevo contacto
+Nuevo contacto — se añadirá
+No hay datos para este periodo.
+Aún no hay artículos. Añade los productos que vendes o compras.
+Sin resultados
+Sin impuesto
+N.º
+No encontrado
+Nota
+Notas
+No se sube nada. Exporta una copia cada semana y guárdala en tu correo, la nube o un USB. Para cambiar de teléfono, exporta aquí e importa allá.
+Prefijos de numeración
+IMPUESTO REPERCUTIDO (en ventas)
+A cuenta
+En línea / UPI
+Abierto
+Abre la factura y toca «Recibir pago», o añade un cobro desde la ficha del cliente.
+Saldo inicial
+El saldo inicial es
+Stock inicial
+Opcional
+Otro
+Otros cargos (envío, etc.)
+Impuesto repercutido, soportado y lo que debes
+Vencida
+RECIBO DE PAGO
+COMPROBANTE DE PAGO
+FACTURA DE COMPRA
+Pagada
+Pagado ahora
+Pagado a
+Parcial
+Concepto
+Contactos
+Contactos (CSV)
+Contacto
+Saldos de contactos
+Cobro
+N.º de cobro
+Pago
+N.º de pago
+Forma de pago
+Pagos asociados
+Teléfono
+Teléfono (con código de país)
+Formato de impresión
+Imprime o guarda en PDF, o envía un mensaje de WhatsApp con el importe pendiente.
+Producto (controlar stock)
+Productos
+Beneficio
+Pérdidas y ganancias
+Beneficio, impuestos, stock, libro diario y más
+Compra
+Orden de compra
+N.º de orden de compra
+N.º de compra
+Precio de compra
+Precio de compra (costo)
+Informe de compras
+Compras
+Las compras suman stock y las ventas lo restan. Las devoluciones lo revierten. Usa «Ajustar stock» para daños o recuentos.
+Compras de este mes
+Cant.
+Cant. vendida
+Cantidad (usa − para reducir)
+Cantidad y valor de cada producto
+Cotización
+Cotizaciones
+Cotizaciones y pedidos
+Precio
+Motivo
+Recibido
+Recibido de
+Recibido ahora
+Transacciones recientes
+Reembolso recibido ahora
+Reembolsado
+Reembolsado ahora
+Quitar línea
+Alquiler
+Alquiler, salarios, facturas
+Informe
+Informes
+Redondear total
+Factura de venta
+Pedido de venta
+N.º de pedido de venta
+Precio de venta
+Valor de venta
+Ventas
+Ventas (antes de impuestos)
+Ventas menos costo de mercancías y gastos
+Informe de ventas
+Ventas de este mes
+Ventas — últimos 7 días
+Igual que la app
+Guardar
+Guardar y nuevo
+Guardar ajuste
+Buscar
+Buscar facturas, contactos, artículos
+Buscar por nombre o teléfono
+Buscar por nombre, código o categoría
+Buscar por nombre, número o importe
+Ver todo
+Servicio
+Ajustes
+Compartir
+Hojas de cálculo
+Empezar a usar BillNest
+Stock
+Historial de stock
+Resumen de stock
+Valor del stock
+Valor del stock (al costo)
+Subtotal
+Proveedor
+Proveedores
+FACTURA
+Toca ＋ Nuevo y luego Factura de venta. Escribe el nombre del cliente, añade artículos e indica cuánto pagó ahora.
+Impuesto
+Etiqueta del ID fiscal
+Nombre del impuesto
+Informe de impuestos
+Régimen fiscal
+Gravable
+Base imponible
+Condiciones
+Condiciones y mensaje de agradecimiento
+¡Gracias por su compra!
+El informe de impuestos muestra el impuesto en ventas, en compras y la diferencia que debes.
+Térmica 80 mm
+Me deben
+Este mes
+Esta página o registro no existe.
+Este trimestre
+Este año
+Hasta
+Por pagar
+Por cobrar
+Total
+Total de gastos
+Total impuesto soportado
+Total impuesto repercutido
+Transporte y combustible
+Tipo
+Escribe DELETE para confirmar
+Escribe un nombre nuevo o elige uno
+Unidad
+Sin pagar
+Facturas sin pagar según su retraso
+IVA
+IVA / impuesto sobre ventas
+Cliente ocasional
+Billetera
+Bienvenido
+Recordatorio por WhatsApp
+A dónde va tu dinero
+Quién te debe y a quién debes
+Pagarás
+Recibirás
+Debes pagar
+Te deben
+Tus datos se quedan en este dispositivo
+cliente
+pendiente
+ej. Comercial Al Noor
+ej. Efectivo depositado en el banco
+ej. Dañado, recuento, regalo
+ej. Cuenta corriente
+ej. Alquiler
+iPhone: Safari → Compartir → Añadir a pantalla de inicio. Android u ordenador: Chrome o Edge → Instalar.
+artículos
+stock insuficiente
+contactos
+registro
+registros
+saldado
+proveedor
+por pagar
+por cobrar
+transacciones
+última copia
+Ajustar stock
+— Ajuste (sumar) —
+— Ajuste (restar) —
+— Ninguna (a cuenta) —
+Devolución de venta
+Devolución de compra
+Facturas vencidas
+Editar
+Convertir en factura
+Importar copia de seguridad
+Excel (CSV)
+Exportar copia de seguridad
+Idioma de la app
+Configuremos tu negocio
+Cobro
+Recibir pago
+Duplicar
+Llamar
+Hacer pago
+Pago
+Imprimir / PDF
+Estado de cuenta
+Venta
+Añadir cuenta
+Añadir artículo
+Añadir contacto
+Nuevo
+Esto no se puede deshacer.
+¿Importar esta copia? Reemplaza los datos de este dispositivo.
+Aún no hay movimientos de dinero.
+Aún no hay movimientos.
+Aún no hay contactos. Aquí aparecerán clientes y proveedores.
+Aún no hay transacciones. Toca ＋ Nuevo para crear tu primera factura.
+Aún no hay nada aquí.
+No se pudo guardar: el almacenamiento está lleno o bloqueado. Exporta una copia y borra datos antiguos.
+Este archivo no es una copia de BillNest.
+Otro (sin impuesto)
+Este número ya está en uso
+artículo(s) nuevo(s) añadido(s)
+guardado
+Ya existe un contacto con este nombre
+Cuenta añadida
+Añade un nombre o márcala como pagada por completo
+Añade al menos un artículo
+Ya existe un artículo con este nombre
+Copia descargada
+Copia restaurada
+Cámara no disponible
+Elige una categoría
+Elige al menos una cuenta
+Elige dos cuentas distintas
+Ajustes del país aplicados
+Eliminado
+Introduce un número válido
+Introduce el importe
+Artículo guardado
+Contacto guardado
+Guardado
+Stock ajustado
+Esta cuenta tiene transacciones. No se puede eliminar.
+Este artículo se usa en transacciones, así que no se puede eliminar.
+Este contacto tiene transacciones. Elimínalas primero.
+Indica quién te pagó
+Indica a quién pagaste
+¿Eliminar esta cuenta?
+¿Eliminar este artículo?
+¿Eliminar este contacto?
+¿Reemplazar tus datos actuales con datos de demostración?
+Reemplazar
+Importar
+Sí
+Aceptar
+Apunta la cámara a un código de barras
+Nota de crédito (devolución de venta)
+Nota de débito (devolución de compra)
+Presupuesto / Cotización
+Factura de compra
+Salarios
+Internet y teléfono
+Material de oficina
+Marketing
+Reparaciones
+PEDIDO DE VENTA
+ORDEN DE COMPRA
+NOTA DE ENTREGA
+NOTA DE DÉBITO
+Impuesto sobre ventas
+ESTADO DE CUENTA
+Saldo a pagar
+Editar orden de compra
+Editar pedido de venta
+Editar nota de entrega
+Editar nota de débito
+PAGADA
+Convertido
+Quitar
+HSN / SAC / SKU
+Ajuste
+Convertir en compra
+Abrir factura
+Abrir compra
+Suministro interestatal (IGST)
+Otros cargos
+Redondeo
+Informe de stock
+Alerta en
+Reembolso recibido
+FACTURA DE VENTA
