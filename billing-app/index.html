@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>BillNest · Billing, Invoices &amp; Stock</title>
+<meta name="claude:search" content="A mobile billing and invoicing app for small shops. Create sale invoices, quotations, purchase bills, payments and expenses, track stock and customer balances, and view profit and VAT reports. Similar to a GST or VAT billing book app, with a blue header and bottom tab bar.">
 <meta name="description" content="Offline billing, invoicing, stock and accounts for small businesses. VAT and GST ready.">
 <meta name="theme-color" content="#1f6feb">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -215,7 +216,7 @@ function blank(){return{v:1,
   categories:['Rent','Salaries','Electricity & Water','Transport & Fuel','Internet & Phone','Office Supplies','Marketing','Repairs','Other']}}
 function load(){try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&d.v){const b=blank();d.settings=Object.assign(b.settings,d.settings);return Object.assign(b,d)}}catch(e){}return blank()}
 let db=load();
-function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){alert('Could not save: device storage is full. Export a backup and remove old data.')}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){notice('Could not save: device storage is full or blocked. Export a backup and remove old data.')}}
 
 /* ---------- formatting ---------- */
 function fmt(n){const s=db.settings;n=r2(n);try{return new Intl.NumberFormat(s.locale,{style:'currency',currency:s.currency,minimumFractionDigits:2,maximumFractionDigits:2}).format(n)}catch(e){return s.currency+' '+n.toFixed(2)}}
@@ -787,15 +788,22 @@ $('#searchBtn').onclick=()=>{openSheet(`<input id="gs" type="search" placeholder
     const P=db.parties.filter(p=>(p.name+' '+(p.phone||'')).toLowerCase().includes(s)).slice(0,5),I=db.items.filter(x=>(x.name+' '+(x.code||'')).toLowerCase().includes(s)).slice(0,5),X=db.txns.filter(t=>(whoOf(t)+' '+docNo(t)+' '+t.total).toLowerCase().includes(s)).sort(byDateDesc).slice(0,8);
     $('#gsr').innerHTML=(P.map(p=>`<a class="row" href="#/party/${p.id}"><div class="avatar">${h(initials(p.name))}</div><div class="main"><b>${h(p.name)}</b><small>Party</small></div><div class="end">${fmt(Math.abs(partyBal(p)))}</div></a>`).join('')+I.map(x=>`<a class="row" href="#/item/${x.id}"><div class="avatar">📦</div><div class="main"><b>${h(x.name)}</b><small>Item</small></div><div class="end">${fmt(x.sale)}</div></a>`).join('')+X.map(txnRow).join(''))||'<p class="muted">No matches</p>'}};
 
+/* ---------- in-app dialogs (work everywhere, including embedded viewers) ---------- */
+function ask(msg,{ok='Yes',danger=false,typed=''}={}){return new Promise(res=>{
+  openSheet(`<p style="font-size:16px;margin:4px 0 14px">${h(msg)}</p>${typed?`<label>Type ${h(typed)} to confirm<input id="askIn" autocomplete="off"></label><br>`:''}<div class="btns"><button class="btn ${danger?'danger':''}" id="askOk">${h(ok)}</button><button class="btn alt" id="askNo">Cancel</button></div>`);
+  const done=v=>{closeSheet();res(v)};$('#askOk').onclick=()=>done(!typed||$('#askIn').value.trim().toUpperCase()===typed);$('#askNo').onclick=()=>done(false);
+  $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')res(false)},{once:true})})}
+function notice(msg){openSheet(`<p style="font-size:16px;margin:4px 0 14px">${h(msg)}</p><button class="btn block" onclick="closeSheet()">OK</button>`)}
+
 /* ---------- actions ---------- */
 const ACTS={
   print(el){const t=db.txns.find(x=>x.id===el.dataset.id);const tpl=el.dataset.tpl||db.settings.template;printHTML(docHTML(t,tpl),tpl==='thermal')},
   async share(el){const t=db.txns.find(x=>x.id===el.dataset.id);try{await navigator.share({title:`${T[t.type].short} ${docNo(t)}`,text:shareText(t)})}catch(e){}},
-  delTxn(el){const t=db.txns.find(x=>x.id===el.dataset.id);if(!confirm(`Delete ${T[t.type].short} ${docNo(t)}? This cannot be undone.`))return;
+  async delTxn(el){const t=db.txns.find(x=>x.id===el.dataset.id);if(!await ask(`Delete ${T[t.type].short} ${docNo(t)}? This cannot be undone.`,{ok:'Delete',danger:true}))return;
     db.txns.forEach(x=>{if(x.ref===t.id)x.ref='';if(x.convertedTo===t.id)delete x.convertedTo});db.txns=db.txns.filter(x=>x!==t);save();toast('Deleted');go('#/txns/'+T[t.type].group)},
-  delParty(el){const id=el.dataset.id;if(db.txns.some(t=>t.partyId===id))return toast('This party has transactions. Delete those first.');if(!confirm('Delete this party?'))return;db.parties=db.parties.filter(p=>p.id!==id);save();go('#/parties')},
-  delItem(el){const id=el.dataset.id;if(db.txns.some(t=>(t.lines||[]).some(l=>l.itemId===id)))return toast('This item is used in transactions, so it cannot be deleted.');if(!confirm('Delete this item?'))return;db.items=db.items.filter(i=>i.id!==id);save();go('#/items')},
-  delAcc(el){const id=el.dataset.id;if(db.txns.some(t=>t.account===id))return toast('This account has transactions. It cannot be deleted.');if(!confirm('Delete this account?'))return;db.accounts=db.accounts.filter(a=>a.id!==id);save();go('#/accounts')},
+  async delParty(el){const id=el.dataset.id;if(db.txns.some(t=>t.partyId===id))return toast('This party has transactions. Delete those first.');if(!await ask('Delete this party?',{ok:'Delete',danger:true}))return;db.parties=db.parties.filter(p=>p.id!==id);save();go('#/parties')},
+  async delItem(el){const id=el.dataset.id;if(db.txns.some(t=>(t.lines||[]).some(l=>l.itemId===id)))return toast('This item is used in transactions, so it cannot be deleted.');if(!await ask('Delete this item?',{ok:'Delete',danger:true}))return;db.items=db.items.filter(i=>i.id!==id);save();go('#/items')},
+  async delAcc(el){const id=el.dataset.id;if(db.txns.some(t=>t.account===id))return toast('This account has transactions. It cannot be deleted.');if(!await ask('Delete this account?',{ok:'Delete',danger:true}))return;db.accounts=db.accounts.filter(a=>a.id!==id);save();go('#/accounts')},
   adjust(){const f=$('#adj');f.hidden=!f.hidden;if(!f.hidden)f.qty.focus()},
   statement(el){printHTML(statementHTML(partyOf(el.dataset.id)))},
   rmLogo(){db.settings.logo='';save();render()},
@@ -808,13 +816,13 @@ const ACTS={
   csvTx(){download(`transactions-${today()}.csv`,'﻿'+csv([['Date','Type','Number','Party/Category','Subtotal','Tax','Total','Paid now','Balance','Account','Notes'],...[...db.txns].sort(byDateAsc).map(t=>[t.date,T[t.type].label,docNo(t),whoOf(t),t.sub??'',t.tax??'',t.total,t.paid??'',T[t.type].kind==='doc'&&T[t.type].pe?dueOf(t):'',(db.accounts.find(a=>a.id===t.account)||{}).name||'',t.notes||''])]),'text/csv')},
   csvParties(){download(`parties-${today()}.csv`,'﻿'+csv([['Name','Type','Phone','Email','Tax ID','Address','Balance (+ receive / − pay)'],...db.parties.map(p=>[p.name,p.type,p.phone,p.email,p.taxId,p.address,partyBal(p)])]),'text/csv')},
   csvItems(){download(`items-${today()}.csv`,'﻿'+csv([['Name','Type','Code','Category','Unit','Sale price','Purchase price','Tax %','Stock'],...db.items.map(i=>[i.name,i.kind,i.code,i.category,i.unit,i.sale,i.purchase,i.tax,i.kind==='service'?'':stockOf(i)])]),'text/csv')},
-  demo(){if(db.txns.length&&!confirm('Replace your current data with demo data?'))return;loadDemo();toast('Demo data loaded');go('#/')},
-  reset(){if(!confirm('Delete ALL parties, items, invoices and settings on this device?'))return;if(prompt('Type DELETE to confirm')!=='DELETE')return;localStorage.removeItem(KEY);db=blank();applyTheme();go('#/')}
+  async demo(){if(db.txns.length&&!await ask('Replace your current data with demo data?',{ok:'Replace'}))return;loadDemo();toast('Demo data loaded');go('#/')},
+  async reset(){if(!await ask('Delete ALL parties, items, invoices and settings on this device?',{ok:'Delete everything',danger:true,typed:'DELETE'}))return;try{localStorage.removeItem(KEY)}catch(e){}db=blank();applyTheme();go('#/')}
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const f=ACTS[b.dataset.act];if(f){e.preventDefault();f(b)}});
-$('#importFile').onchange=e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=()=>{try{const d=JSON.parse(r.result);if(!d||!d.v||!Array.isArray(d.txns))throw 0;
-  if(!confirm(`Import backup with ${d.parties.length} parties and ${d.txns.length} transactions? This replaces the data on this device.`))return;
-  localStorage.setItem(KEY,JSON.stringify(d));db=load();applyTheme();toast('Backup restored');go('#/')}catch(x){alert('This file is not a BillNest backup.')}};r.readAsText(file);e.target.value=''};
+$('#importFile').onchange=e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();r.onload=async()=>{try{const d=JSON.parse(r.result);if(!d||!d.v||!Array.isArray(d.txns))throw 0;
+  if(!await ask(`Import backup with ${d.parties.length} parties and ${d.txns.length} transactions? This replaces the data on this device.`,{ok:'Import'}))return;
+  localStorage.setItem(KEY,JSON.stringify(d));db=load();applyTheme();toast('Backup restored');go('#/')}catch(x){notice('This file is not a BillNest backup.')}};r.readAsText(file);e.target.value=''};
 $('#back').onclick=()=>{if(history.length>1)history.back();else go('#/')};
 
 /* ---------- demo data ---------- */
