@@ -1,0 +1,1455 @@
+{
+ "pages": 198,
+ "requested": 198,
+ "line_weights": [
+  0.3,
+  0.5,
+  0.75,
+  1.0
+ ],
+ "weights_ok": true,
+ "fonts": [
+  [
+   "Accent",
+   14
+  ],
+  [
+   "Body",
+   7
+  ],
+  [
+   "Body",
+   9
+  ],
+  [
+   "Bold",
+   11
+  ],
+  [
+   "Title",
+   30
+  ],
+  [
+   "Title",
+   54
+  ]
+ ],
+ "fonts_ok": true,
+ "out_of_area": [],
+ "text_overflow": [],
+ "small_shapes": [],
+ "notes": [
+  "p17 colouring: art fills 82% of the bordered area",
+  "p27 colouring: art fills 79% of the bordered area",
+  "p37 colouring: art fills 78% of the bordered area",
+  "p47 colouring: art fills 77% of the bordered area",
+  "p57 colouring: art fills 94% of the bordered area",
+  "p67 colouring: art fills 96% of the bordered area",
+  "p77 colouring: art fills 89% of the bordered area",
+  "p87 colouring: art fills 84% of the bordered area",
+  "p97 colouring: art fills 72% of the bordered area",
+  "p107 colouring: art fills 86% of the bordered area",
+  "p117 colouring: art fills 93% of the bordered area",
+  "p127 colouring: art fills 92% of the bordered area",
+  "p128 colouring: art fills 78% of the bordered area",
+  "p129 colouring: art fills 79% of the bordered area",
+  "p130 colouring: art fills 78% of the bordered area",
+  "p131 colouring: art fills 79% of the bordered area",
+  "p132 colouring: art fills 80% of the bordered area",
+  "p133 colouring: art fills 78% of the bordered area",
+  "p134 colouring: art fills 73% of the bordered area"
+ ],
+ "art_coverage_pct_of_content_area": {
+  "cover": {
+   "limit": [
+    45,
+    60
+   ],
+   "min": 64.8,
+   "max": 64.8,
+   "pages": 1,
+   "outside": [
+    [
+     1,
+     64.8
+    ]
+   ]
+  },
+  "plain": {
+   "limit": [
+    0,
+    5
+   ],
+   "min": 0.6,
+   "max": 1.3,
+   "pages": 128,
+   "outside": []
+  },
+  "mcover": {
+   "limit": [
+    40,
+    50
+   ],
+   "min": 59.3,
+   "max": 62.5,
+   "pages": 12,
+   "outside": [
+    [
+     8,
+     59.3
+    ],
+    [
+     18,
+     59.3
+    ],
+    [
+     28,
+     61.1
+    ],
+    [
+     38,
+     60.2
+    ],
+    [
+     48,
+     61.4
+    ],
+    [
+     58,
+     62.0
+    ],
+    [
+     68,
+     61.5
+    ],
+    [
+     78,
+     60.6
+    ],
+    [
+     88,
+     61.2
+    ],
+    [
+     98,
+     62.5
+    ],
+    [
+     108,
+     61.7
+    ],
+    [
+     118,
+     60.7
+    ]
+   ]
+  },
+  "cal": {
+   "limit": [
+    0,
+    10
+   ],
+   "min": 6.2,
+   "max": 10.0,
+   "pages": 12,
+   "outside": []
+  },
+  "tracker": {
+   "limit": [
+    0,
+    35
+   ],
+   "min": 11.9,
+   "max": 24.8,
+   "pages": 24,
+   "outside": []
+  },
+  "colour": {
+   "limit": [
+    80,
+    90
+   ],
+   "min": 50.5,
+   "max": 67.3,
+   "pages": 19,
+   "outside": [
+    [
+     17,
+     57.7
+    ],
+    [
+     27,
+     55.4
+    ],
+    [
+     37,
+     54.9
+    ],
+    [
+     47,
+     54.5
+    ],
+    [
+     57,
+     66.3
+    ],
+    [
+     67,
+     67.3
+    ],
+    [
+     77,
+     62.3
+    ],
+    [
+     87,
+     59.4
+    ],
+    [
+     97,
+     50.5
+    ],
+    [
+     107,
+     60.7
+    ],
+    [
+     117,
+     65.5
+    ],
+    [
+     127,
+     64.5
+    ],
+    [
+     128,
+     61.1
+    ],
+    [
+     129,
+     61.1
+    ],
+    [
+     130,
+     61.1
+    ],
+    [
+     131,
+     61.1
+    ],
+    [
+     132,
+     61.1
+    ],
+    [
+     133,
+     61.1
+    ],
+    [
+     134,
+     51.7
+    ]
+   ]
+  },
+  "weekly": {
+   "limit": [
+    0,
+    8
+   ],
+   "min": 0.7,
+   "max": 1.8,
+   "pages": 2,
+   "outside": []
+  }
+ },
+ "plan": [
+  {
+   "page": 1,
+   "type": "Planner cover",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 2,
+   "type": "This journal belongs to, how to use, colour key",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 3,
+   "type": "Index",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 4,
+   "type": "2027 at a glance",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 5,
+   "type": "Yearly goals",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 6,
+   "type": "Word of the year",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 7,
+   "type": "Year in review",
+   "section": "Getting Started",
+   "theme": "Neutral"
+  },
+  {
+   "page": 8,
+   "type": "Cover",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 9,
+   "type": "Monthly planner",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 10,
+   "type": "Monthly trackers",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 11,
+   "type": "Mood tracker",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 12,
+   "type": "Monthly bingo",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 13,
+   "type": "Doodle of the day",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 14,
+   "type": "Gratitude & highlights",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 15,
+   "type": "Monthly budget",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 16,
+   "type": "Monthly review",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 17,
+   "type": "Colouring page",
+   "section": "January",
+   "theme": "Citrus"
+  },
+  {
+   "page": 18,
+   "type": "Cover",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 19,
+   "type": "Monthly planner",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 20,
+   "type": "Monthly trackers",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 21,
+   "type": "Mood tracker",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 22,
+   "type": "Monthly bingo",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 23,
+   "type": "Doodle of the day",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 24,
+   "type": "Gratitude & highlights",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 25,
+   "type": "Monthly budget",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 26,
+   "type": "Monthly review",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 27,
+   "type": "Colouring page",
+   "section": "February",
+   "theme": "Seeds and pods"
+  },
+  {
+   "page": 28,
+   "type": "Cover",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 29,
+   "type": "Monthly planner",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 30,
+   "type": "Monthly trackers",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 31,
+   "type": "Mood tracker",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 32,
+   "type": "Monthly bingo",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 33,
+   "type": "Doodle of the day",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 34,
+   "type": "Gratitude & highlights",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 35,
+   "type": "Monthly budget",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 36,
+   "type": "Monthly review",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 37,
+   "type": "Colouring page",
+   "section": "March",
+   "theme": "Wind"
+  },
+  {
+   "page": 38,
+   "type": "Cover",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 39,
+   "type": "Monthly planner",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 40,
+   "type": "Monthly trackers",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 41,
+   "type": "Mood tracker",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 42,
+   "type": "Monthly bingo",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 43,
+   "type": "Doodle of the day",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 44,
+   "type": "Gratitude & highlights",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 45,
+   "type": "Monthly budget",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 46,
+   "type": "Monthly review",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 47,
+   "type": "Colouring page",
+   "section": "April",
+   "theme": "Rain walk"
+  },
+  {
+   "page": 48,
+   "type": "Cover",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 49,
+   "type": "Monthly planner",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 50,
+   "type": "Monthly trackers",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 51,
+   "type": "Mood tracker",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 52,
+   "type": "Monthly bingo",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 53,
+   "type": "Doodle of the day",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 54,
+   "type": "Gratitude & highlights",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 55,
+   "type": "Monthly budget",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 56,
+   "type": "Monthly review",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 57,
+   "type": "Colouring page",
+   "section": "May",
+   "theme": "Bees"
+  },
+  {
+   "page": 58,
+   "type": "Cover",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 59,
+   "type": "Monthly planner",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 60,
+   "type": "Monthly trackers",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 61,
+   "type": "Mood tracker",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 62,
+   "type": "Monthly bingo",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 63,
+   "type": "Doodle of the day",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 64,
+   "type": "Gratitude & highlights",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 65,
+   "type": "Monthly budget",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 66,
+   "type": "Monthly review",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 67,
+   "type": "Colouring page",
+   "section": "June",
+   "theme": "Shoreline"
+  },
+  {
+   "page": 68,
+   "type": "Cover",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 69,
+   "type": "Monthly planner",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 70,
+   "type": "Monthly trackers",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 71,
+   "type": "Mood tracker",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 72,
+   "type": "Monthly bingo",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 73,
+   "type": "Doodle of the day",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 74,
+   "type": "Gratitude & highlights",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 75,
+   "type": "Monthly budget",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 76,
+   "type": "Monthly review",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 77,
+   "type": "Colouring page",
+   "section": "July",
+   "theme": "Fruit stand"
+  },
+  {
+   "page": 78,
+   "type": "Cover",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 79,
+   "type": "Monthly planner",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 80,
+   "type": "Monthly trackers",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 81,
+   "type": "Mood tracker",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 82,
+   "type": "Monthly bingo",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 83,
+   "type": "Doodle of the day",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 84,
+   "type": "Gratitude & highlights",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 85,
+   "type": "Monthly budget",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 86,
+   "type": "Monthly review",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 87,
+   "type": "Colouring page",
+   "section": "August",
+   "theme": "Sky"
+  },
+  {
+   "page": 88,
+   "type": "Cover",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 89,
+   "type": "Monthly planner",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 90,
+   "type": "Monthly trackers",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 91,
+   "type": "Mood tracker",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 92,
+   "type": "Monthly bingo",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 93,
+   "type": "Doodle of the day",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 94,
+   "type": "Gratitude & highlights",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 95,
+   "type": "Monthly budget",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 96,
+   "type": "Monthly review",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 97,
+   "type": "Colouring page",
+   "section": "September",
+   "theme": "Desk"
+  },
+  {
+   "page": 98,
+   "type": "Cover",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 99,
+   "type": "Monthly planner",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 100,
+   "type": "Monthly trackers",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 101,
+   "type": "Mood tracker",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 102,
+   "type": "Monthly bingo",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 103,
+   "type": "Doodle of the day",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 104,
+   "type": "Gratitude & highlights",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 105,
+   "type": "Monthly budget",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 106,
+   "type": "Monthly review",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 107,
+   "type": "Colouring page",
+   "section": "October",
+   "theme": "Forest floor"
+  },
+  {
+   "page": 108,
+   "type": "Cover",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 109,
+   "type": "Monthly planner",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 110,
+   "type": "Monthly trackers",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 111,
+   "type": "Mood tracker",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 112,
+   "type": "Monthly bingo",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 113,
+   "type": "Doodle of the day",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 114,
+   "type": "Gratitude & highlights",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 115,
+   "type": "Monthly budget",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 116,
+   "type": "Monthly review",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 117,
+   "type": "Colouring page",
+   "section": "November",
+   "theme": "Evening light"
+  },
+  {
+   "page": 118,
+   "type": "Cover",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 119,
+   "type": "Monthly planner",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 120,
+   "type": "Monthly trackers",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 121,
+   "type": "Mood tracker",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 122,
+   "type": "Monthly bingo",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 123,
+   "type": "Doodle of the day",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 124,
+   "type": "Gratitude & highlights",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 125,
+   "type": "Monthly budget",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 126,
+   "type": "Monthly review",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 127,
+   "type": "Colouring page",
+   "section": "December",
+   "theme": "Knit and snow"
+  },
+  {
+   "page": 128,
+   "type": "Mandala colouring 1",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 129,
+   "type": "Mandala colouring 2",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 130,
+   "type": "Mandala colouring 3",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 131,
+   "type": "Mandala colouring 4",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 132,
+   "type": "Mandala colouring 5",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 133,
+   "type": "Mandala colouring 6",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 134,
+   "type": "Colour your cover",
+   "section": "Colouring Pages",
+   "theme": "Neutral"
+  },
+  {
+   "page": 135,
+   "type": "Daily planner",
+   "section": "Daily & Weekly",
+   "theme": "Neutral"
+  },
+  {
+   "page": 136,
+   "type": "Weekly layout",
+   "section": "Daily & Weekly",
+   "theme": "Neutral"
+  },
+  {
+   "page": 137,
+   "type": "Weekly layout (right page)",
+   "section": "Daily & Weekly",
+   "theme": "Neutral"
+  },
+  {
+   "page": 138,
+   "type": "Morning routine",
+   "section": "Daily & Weekly",
+   "theme": "Neutral"
+  },
+  {
+   "page": 139,
+   "type": "Evening routine",
+   "section": "Daily & Weekly",
+   "theme": "Neutral"
+  },
+  {
+   "page": 140,
+   "type": "To-do lists",
+   "section": "Daily & Weekly",
+   "theme": "Neutral"
+  },
+  {
+   "page": 141,
+   "type": "Yearly trackers",
+   "section": "Trackers",
+   "theme": "Neutral"
+  },
+  {
+   "page": 142,
+   "type": "Tetris-style trackers",
+   "section": "Trackers",
+   "theme": "Neutral"
+  },
+  {
+   "page": 143,
+   "type": "Birthdays",
+   "section": "Trackers",
+   "theme": "Neutral"
+  },
+  {
+   "page": 144,
+   "type": "Countdowns",
+   "section": "Trackers",
+   "theme": "Neutral"
+  },
+  {
+   "page": 145,
+   "type": "Exercise log",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 146,
+   "type": "Weight tracker",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 147,
+   "type": "Self-care bingo",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 148,
+   "type": "Self-care tracker",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 149,
+   "type": "30-day fitness challenge",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 150,
+   "type": "30-day self-care challenge",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 151,
+   "type": "Water & sleep log",
+   "section": "Health & Self-Care",
+   "theme": "Neutral"
+  },
+  {
+   "page": 152,
+   "type": "Reading log",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 153,
+   "type": "Book list",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 154,
+   "type": "Book reviews",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 155,
+   "type": "Reading challenge",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 156,
+   "type": "Study plan",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 157,
+   "type": "Study tracker",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 158,
+   "type": "Exams & assignments",
+   "section": "Reading & Study",
+   "theme": "Neutral"
+  },
+  {
+   "page": 159,
+   "type": "Yearly budget",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 160,
+   "type": "Expense log",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 161,
+   "type": "Income log",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 162,
+   "type": "Spending log",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 163,
+   "type": "Bill tracker",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 164,
+   "type": "Subscription tracker",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 165,
+   "type": "52-week savings challenge",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 166,
+   "type": "100 envelope challenge",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 167,
+   "type": "Debt tracker",
+   "section": "Budget & Finance",
+   "theme": "Neutral"
+  },
+  {
+   "page": 168,
+   "type": "Meal plan",
+   "section": "Meals & Cleaning",
+   "theme": "Neutral"
+  },
+  {
+   "page": 169,
+   "type": "Grocery list",
+   "section": "Meals & Cleaning",
+   "theme": "Neutral"
+  },
+  {
+   "page": 170,
+   "type": "Cleaning schedule",
+   "section": "Meals & Cleaning",
+   "theme": "Neutral"
+  },
+  {
+   "page": 171,
+   "type": "Deep cleaning checklist",
+   "section": "Meals & Cleaning",
+   "theme": "Neutral"
+  },
+  {
+   "page": 172,
+   "type": "30-day declutter challenge",
+   "section": "Meals & Cleaning",
+   "theme": "Neutral"
+  },
+  {
+   "page": 173,
+   "type": "Travel plans",
+   "section": "Travel & Outings",
+   "theme": "Neutral"
+  },
+  {
+   "page": 174,
+   "type": "Trip countdown",
+   "section": "Travel & Outings",
+   "theme": "Neutral"
+  },
+  {
+   "page": 175,
+   "type": "Packing list",
+   "section": "Travel & Outings",
+   "theme": "Neutral"
+  },
+  {
+   "page": 176,
+   "type": "Bucket list",
+   "section": "Travel & Outings",
+   "theme": "Neutral"
+  },
+  {
+   "page": 177,
+   "type": "Trip activities",
+   "section": "Travel & Outings",
+   "theme": "Neutral"
+  },
+  {
+   "page": 178,
+   "type": "Places to visit",
+   "section": "Travel & Outings",
+   "theme": "Neutral"
+  },
+  {
+   "page": 179,
+   "type": "Weekly habit tracker",
+   "section": "Habits & Goals",
+   "theme": "Neutral"
+  },
+  {
+   "page": 180,
+   "type": "Goal setting",
+   "section": "Habits & Goals",
+   "theme": "Neutral"
+  },
+  {
+   "page": 181,
+   "type": "Vision board",
+   "section": "Habits & Goals",
+   "theme": "Neutral"
+  },
+  {
+   "page": 182,
+   "type": "Goal mapping",
+   "section": "Habits & Goals",
+   "theme": "Neutral"
+  },
+  {
+   "page": 183,
+   "type": "Brain dump",
+   "section": "Habits & Goals",
+   "theme": "Neutral"
+  },
+  {
+   "page": 184,
+   "type": "Positive notes",
+   "section": "Habits & Goals",
+   "theme": "Neutral"
+  },
+  {
+   "page": 185,
+   "type": "Spring bucket list",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 186,
+   "type": "Summer bucket list",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 187,
+   "type": "Autumn bucket list",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 188,
+   "type": "Winter bucket list",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 189,
+   "type": "Christmas journal",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 190,
+   "type": "Christmas wishlist",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 191,
+   "type": "Gift list",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 192,
+   "type": "Christmas countdown",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 193,
+   "type": "Holiday card list",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 194,
+   "type": "Holiday menu",
+   "section": "Seasonal & Holidays",
+   "theme": "Neutral"
+  },
+  {
+   "page": 195,
+   "type": "Notes (lined)",
+   "section": "Notes",
+   "theme": "Neutral"
+  },
+  {
+   "page": 196,
+   "type": "Notes (lined)",
+   "section": "Notes",
+   "theme": "Neutral"
+  },
+  {
+   "page": 197,
+   "type": "Notes (dot grid)",
+   "section": "Notes",
+   "theme": "Neutral"
+  },
+  {
+   "page": 198,
+   "type": "Notes (dot grid)",
+   "section": "Notes",
+   "theme": "Neutral"
+  }
+ ]
+}
