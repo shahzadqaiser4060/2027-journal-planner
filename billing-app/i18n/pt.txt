@@ -352,7 +352,7 @@ Você vai receber
 Seus dados ficam neste aparelho
 cliente
 devido
-ex.: Comercial Al Noor
+ex.: Minha Loja
 ex.: Dinheiro depositado no banco
 ex.: Avariado, contagem, brinde
 ex.: Conta corrente
@@ -477,3 +477,4 @@ Relatório de estoque
 Alerta em
 Reembolso recebido
 FATURA DE VENDA
+Por

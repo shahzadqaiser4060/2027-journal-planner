@@ -352,7 +352,7 @@ Te deben
 Tus datos se quedan en este dispositivo
 cliente
 pendiente
-ej. Comercial Al Noor
+p. ej., Mi Tienda
 ej. Efectivo depositado en el banco
 ej. Dañado, recuento, regalo
 ej. Cuenta corriente
@@ -477,3 +477,4 @@ Informe de stock
 Alerta en
 Reembolso recibido
 FACTURA DE VENTA
+Por

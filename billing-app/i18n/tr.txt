@@ -352,7 +352,7 @@ Alacağınız
 Verileriniz bu cihazda kalır
 müşteri
 vade
-örn. Al Noor Ticaret
+örn. Dükkanım
 örn. Bankaya yatırılan nakit
 örn. Hasarlı, sayım, hediye
 örn. Vadesiz hesap
@@ -477,3 +477,4 @@ Stok raporu
 Uyarı:
 Alınan iade
 SATIŞ FATURASI
+Adına

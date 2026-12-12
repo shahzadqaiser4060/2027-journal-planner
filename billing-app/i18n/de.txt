@@ -352,7 +352,7 @@ Sie erhalten
 Ihre Daten bleiben auf diesem Gerät
 Kunde
 fällig
-z. B. Al Noor Handel
+z. B. Mein Laden
 z. B. Bargeld bei der Bank eingezahlt
 z. B. Beschädigt, Inventur, Geschenk
 z. B. Girokonto
@@ -477,3 +477,4 @@ Bestandsbericht
 Warnung bei
 Erstattung erhalten
 VERKAUFSRECHNUNG
+Für

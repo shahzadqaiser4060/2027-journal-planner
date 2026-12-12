@@ -352,7 +352,7 @@ Vous recevrez
 Vos données restent sur cet appareil
 client
 dû
-ex. Al Noor Trading
+ex. Ma Boutique
 ex. Espèces déposées en banque
 ex. Abîmé, inventaire, cadeau
 ex. Compte courant
@@ -477,3 +477,4 @@ Rapport de stock
 Alerte à
 Remboursement reçu
 FACTURE DE VENTE
+Pour

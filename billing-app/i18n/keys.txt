@@ -352,7 +352,7 @@ You'll receive
 Your data stays on this device
 customer
 due
-e.g. Al Noor Trading
+e.g. My Shop
 e.g. Cash deposited to bank
 e.g. Damaged, counted, gift
 e.g. Emirates NBD Current
@@ -477,3 +477,4 @@ Stock report
 Alert at
 Refund received
 SALE INVOICE
+For

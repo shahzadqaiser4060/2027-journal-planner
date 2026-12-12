@@ -352,7 +352,7 @@ Akan Anda terima
 Data Anda tetap di perangkat ini
 pelanggan
 jatuh tempo
-mis. Toko Al Noor
+mis. Toko Saya
 mis. Setor tunai ke bank
 mis. Rusak, hitung ulang, hadiah
 mis. Rekening giro
@@ -477,3 +477,4 @@ Laporan stok
 Peringatan pada
 Refund diterima
 FAKTUR PENJUALAN
+Untuk
