@@ -145,13 +145,14 @@ class Page:
                 self.dot(p[1], p[2], 1.0); continue
             self.stroke(W_ART if p[0] == 'o' else W_CELL)
             self.c.setFillGray(1)
+            closed = p[0] in 'oi'
             pa = self.c.beginPath()
             for s in p[1]:
                 if s[0] == 'M': pa.moveTo(self.X(s[1]), self.Y(s[2]))
                 elif s[0] == 'L': pa.lineTo(self.X(s[1]), self.Y(s[2]))
                 elif s[0] == 'C': pa.curveTo(self.X(s[1]), self.Y(s[2]), self.X(s[3]), self.Y(s[4]), self.X(s[5]), self.Y(s[6]))
                 else: pa.close()
-            self.c.drawPath(pa, stroke=1, fill=1 if p[0] == 'o' else 0)   # white fill only hides overlaps
+            self.c.drawPath(pa, stroke=1, fill=1 if closed else 0)   # white fill only hides overlaps
             self.c.setFillGray(0)
         x, y, w, h = pl['bbox']
         self.ext(x, y, x + w, y + h, 'art:' + pl['name'])
@@ -174,7 +175,7 @@ class Page:
         r = seed(key)
         boxes = []
         for nm, sz, (fx, fy) in zip(names, sizes, pos):
-            pl = placed(nm, x + fx * w, y + fy * h, sz, r.uniform(-16, 16))
+            pl = placed(nm, x + fx * w, y + fy * h, sz, r.uniform(-16, 16), rich=sz >= 30)
             self.art(pl, minimum); boxes.append(pl['bbox'])
         done = tries = 0
         while done < spacers and tries < 80:
@@ -323,6 +324,88 @@ class Page:
         QA['coverage'].append((self.n, kind, round(pct, 1)))
 
 
+def pack(pg, region, tiers, key, obstacles=(), keep=(), minimum=3.0, rich_from=24, count=True):
+    """Fill a region with motifs of falling size (large first), never leaving the region."""
+    x0, y0, w, h = region
+    r = seed(key)
+    circles, items = list(obstacles), []
+    for names, size, tries in tiers:
+        fails = 0
+        while fails < tries:
+            nm = r.choice(names)
+            cx, cy = x0 + r.uniform(0, w), y0 + r.uniform(0, h)
+            pl = placed(nm, cx, cy, size * r.uniform(0.9, 1.08), r.uniform(-35, 35), rich=size >= rich_from)
+            b = pl['bbox']
+            rad = 0.5 * max(b[2], b[3]) * 0.88 if size >= 20 else 0.5 * math.sqrt(b[2] * b[3])
+            ok = b[0] >= x0 and b[1] >= y0 and b[0] + b[2] <= x0 + w and b[1] + b[3] <= y0 + h
+            ok = ok and all(math.hypot(cx - ox, cy - oy) >= rad + orad + 1.3 for ox, oy, orad in circles)
+            ok = ok and all(not (b[0] < kx + kw + 3 and b[0] + b[2] > kx - 3 and b[1] < ky + kh + 3 and b[1] + b[3] > ky - 3)
+                            for kx, ky, kw, kh in keep)
+            if ok:
+                circles.append((cx, cy, rad)); items.append(pl); fails = 0
+            else:
+                fails += 1
+    used = 0
+    for pl in items[::-1]:
+        pg.art(pl, minimum=minimum if pl['name'] not in ('bead', 'spark') else 0, count=count)
+        used += pl['bbox'][2] * pl['bbox'][3]
+    return used / (w * h) * 100
+
+
+def polar(cx, cy, r, a):
+    return (cx + r * math.cos(a), cy + r * math.sin(a))
+
+
+def draw_mandala(pg, cx, cy, R, key, nrings=5):
+    """A real radial mandala: rings of petals, scallops and beads, drawn from the outside in."""
+    r = seed(key)
+    edges = [R * f for f in ([0.13, 0.3, 0.5, 0.72, 1.0] if nrings == 5 else [0.3, 0.62, 1.0])]
+    base = r.choice([6, 8, 10])
+    shapes = []
+    for k in range(len(edges) - 1, 0, -1):
+        ra, rb = edges[k - 1], edges[k]
+        n = base * (1 if k == 1 else 2 if k < 4 else r.choice([2, 3]))
+        while 2 * math.pi * ra / n < 3.4 and n > base:
+            n //= 2
+        style = r.choice(['petal', 'round', 'bead'] if k > 1 else ['petal', 'round'])
+        off = r.choice([0, 0.5])
+        da = math.pi / n
+        layers = [(0.5, 1.0), (0, 0.93)] if style != 'bead' else [(0, 1)]
+        for shift, reach in layers:
+            for i in range(n):
+                a = 2 * math.pi * (i + off + shift) / n
+                tip = ra + (rb - ra) * reach
+                if style == 'bead':
+                    d = min(rb - ra, 2 * math.pi * (ra + rb) / 2 / n) * 0.8
+                    c0 = polar(cx, cy, (ra + rb) / 2, a)
+                    pts = [polar(c0[0], c0[1], d / 2, t * math.pi / 4) for t in range(8)]
+                    from motifs import S as _S
+                    shapes.append(('o', _S(pts)))
+                    continue
+                bulge = 1.25 if style == 'round' else 0.75
+                mid = ra + (tip - ra) * (0.72 if style == 'round' else 0.45)
+                p0, p3 = polar(cx, cy, ra, a - da), polar(cx, cy, ra, a + da)
+                t = polar(cx, cy, tip, a)
+                c1, c2 = polar(cx, cy, mid, a - da * bulge), polar(cx, cy, tip, a - da * (0.55 if style == 'round' else 0.08))
+                c3, c4 = polar(cx, cy, tip, a + da * (0.55 if style == 'round' else 0.08)), polar(cx, cy, mid, a + da * bulge)
+                shapes.append(('o', [('M',) + p0, ('C',) + c1 + c2 + t, ('C',) + c3 + c4 + p3, ('Z',)]))
+        if style == 'bead':
+            shapes.insert(len(shapes) - n, ('o', circle_path(cx, cy, rb)))
+        shapes.append(('o', circle_path(cx, cy, ra)))
+    shapes.append(('i', circle_path(cx, cy, edges[0] * 0.5)))
+    pg.art(dict(parts=shapes, bbox=(cx - R, cy - R, 2 * R, 2 * R), min_shape=9, name='mandala'), minimum=3.0)
+
+
+def circle_path(cx, cy, rad):
+    k = 0.5523 * rad
+    return [('M', cx + rad, cy), ('C', cx + rad, cy + k, cx + k, cy + rad, cx, cy + rad),
+            ('C', cx - k, cy + rad, cx - rad, cy + k, cx - rad, cy), ('C', cx - rad, cy - k, cx - k, cy - rad, cx, cy - rad),
+            ('C', cx + k, cy - rad, cx + rad, cy - k, cx + rad, cy), ('Z',)]
+
+
+FILL = (['bead', 'spark'], 6.5, 500)
+
+
 def big(nm, x, y, area, cap, r):
     """Place a motif so its bounding box covers `area` mm2 (longest side capped), choosing the rotation
     that makes the bounding box squarest."""
@@ -332,7 +415,7 @@ def big(nm, x, y, area, cap, r):
         fill = b['bbox'][2] * b['bbox'][3] / 1e4
         if best is None or fill > best[0]:
             best = (fill, rot)
-    return placed(nm, x, y, min(cap, math.sqrt(area / best[0])), best[1])
+    return placed(nm, x, y, min(cap, math.sqrt(area / best[0])), best[1], rich=True)
 
 
 # ================= page renderers =================
@@ -347,10 +430,11 @@ def p_cover(pg, s):
     names = ['leaf', 'pebble', 'leaf_b', 'pebble_b', 'leaf']
     pos = [(45, 108), (135, 104), (90, 166), (42, 224), (138, 226)]
     pos = [(40, 110), (140, 108), (90, 168), (40, 228), (140, 229)]
+    obs = []
     for nm, (x, y) in zip(names, pos):
-        pg.art(big(nm, x, y, 4500, 76, r))
-    for i, (x, y) in enumerate([(90, 100), (16, 168), (164, 166), (90, 236), (90, 76)]):
-        pg.spacer([2, 0, 2, 0, 0][i], x, y, r)
+        pl = big(nm, x, y, 4500, 76, r)
+        pg.art(pl); obs.append((x, y, 0.5 * math.sqrt(pl['bbox'][2] * pl['bbox'][3]) * 1.0))
+    pack(pg, (0, 66, CW, CH - 66), [(NEUTRAL['main'], 24, 300), (NEUTRAL['main'], 14, 400), FILL], 'coverfill', obs, minimum=4.0)
     return 'cover'
 
 
@@ -453,10 +537,11 @@ def p_mcover(pg, s):
     r.shuffle(names)
     names = names + [names[0]]
     pos = [(36, 116), (144, 116), (35, 185), (145, 185), (90, 237)]
+    obs = []
     for k, (nm, (x, y)) in enumerate(zip(names, pos)):
-        pg.art(big(nm, x, y, 2900 if k == 4 else 4380, 54 if k == 4 else 70, r))
-    for i, (x, y) in enumerate([(90, 96), (90, 150), (78, 124), (102, 172), (90, 186)]):
-        pg.spacer(i % 3, x, y, r)
+        pl = big(nm, x, y, 2900 if k == 4 else 4380, 54 if k == 4 else 70, r)
+        pg.art(pl); obs.append((x, y, 0.5 * math.sqrt(pl['bbox'][2] * pl['bbox'][3]) * 1.0))
+    pack(pg, (0, 80, CW, CH - 84), [(pg.theme['main'], 26, 300), (pg.theme['simple'], 15, 400), FILL], ('mcoverfill', m), obs, minimum=4.0)
     return 'mcover'
 
 
@@ -479,10 +564,10 @@ def p_cal(pg, s):
             if hol:
                 for i, ln in enumerate(wrap(hol, 'Body', 7, cw - 9)):
                     pg.text(x + 7, y + 4.0 + i * 3, ln, 'Body', 7)
-    k = 41 if first + n <= 41 else None
-    if k:
-        r = seed('cal', m)
-        pg.art(placed(r.choice(pg.theme['simple']), 6.5 * cw, BODY_Y + 8 + 5 * 30 + 15, (cw - 7, 23), r.uniform(-10, 10), fit='box'))
+    r = seed('cal', m)
+    for k in list(range(first)) + list(range(first + n, 42)):
+        nm = pg.theme['simple'][k % len(pg.theme['simple'])]
+        pg.art(placed(nm, (k % 7 + .5) * cw, BODY_Y + 8 + (k // 7) * 30 + 15, (cw - 7, 23), r.uniform(-12, 12), fit='box', rich=True))
     pg.lined(0, BODY_Y + 192, CW, 41, 'Notes')
     return 'cal'
 
@@ -613,71 +698,43 @@ def p_review(pg, s):
     return 'plain'
 
 
-def pattern(pg, names, key, x0, y0, w, h, cols=4, rows=5, skip=()):
-    r = seed(key)
-    cw, ch = w / cols, h / rows
-    used = 0.0
-    for j in range(rows):
-        for i in range(cols):
-            if (i, j) in skip: continue
-            nm = names[(i + j * 3) % len(names)]
-            best = None
-            for rot in (r.uniform(-25, 25), r.uniform(40, 70), r.uniform(-70, -40), r.uniform(80, 100)):
-                pl = placed(nm, x0 + (i + .5) * cw, y0 + (j + .5) * ch, (cw * 0.95, ch * 0.95), rot, fit='box')
-                if best is None or pl['bbox'][2] * pl['bbox'][3] > best['bbox'][2] * best['bbox'][3]:
-                    best = pl
-            pg.art(best, minimum=3.0)
-            used += best['bbox'][2] * best['bbox'][3]
-    for j in range(1, rows):
-        for i in range(1, cols):
-            if not any((a, b) in skip for a in (i - 1, i) for b in (j - 1, j)) and (i + j) % 2 == 0:
-                pg.dot(x0 + i * cw, y0 + j * ch, 1.2)
-    QA['notes'].append('p%d colouring: art fills %.0f%% of the bordered area' % (pg.n, used / (w * h) * 100))
+COL_REGION = (10, BODY_Y + 10, CW - 20, BODY_H - 20)
+
+
+def colour_note(pg, pct):
+    QA['notes'].append('p%d colouring: art fills %.0f%% of the bordered area' % (pg.n, pct))
 
 
 def p_colour(pg, s):
     pg.header('%s colouring page' % MONTHS[s['theme']], art=False, label_style=True)
-    pattern(pg, pg.theme['main'], ('col', s['theme']), 10, BODY_Y + 10, CW - 20, BODY_H - 20)
+    t = pg.theme
+    colour_note(pg, pack(pg, COL_REGION, [(t['main'], 50, 250), (t['main'], 34, 400), (t['main'], 22, 500),
+                                          (t['simple'], 13, 600), FILL], ('col', s['theme'])))
     return 'colour'
 
 
 def p_mandala(pg, s):
     i = s['i']
     pg.header('Mandala colouring %d' % (i + 1), art=False, label_style=True)
-    r = seed('mandala', i)
-    cx, cy = CW / 2, BODY_Y + BODY_H / 2
-    n1, n2 = [(6, 12), (5, 10), (7, 14), (6, 10), (8, 12), (5, 14)][i]
-    centre = ['pebble', 'spark', 'pebble_b', 'spark', 'pebble', 'pebble_b'][i]
-    ring1 = ['leaf_b', 'leaf', 'leaf_b', 'pebble', 'leaf', 'leaf_b'][i]
-    ring2 = [('leaf', 'pebble'), ('leaf_b', 'spark'), ('pebble_b', 'leaf_b'), ('leaf_b', 'leaf'), ('spark', 'leaf_b'), ('leaf', 'pebble_b')][i]
-    used = 0
-    def put(nm, x, y, size, rot):
-        nonlocal used
-        pl = placed(nm, x, y, size, rot); pg.art(pl, minimum=3.0); used += pl['bbox'][2] * pl['bbox'][3]
-    put(centre, cx, cy, 30, r.uniform(0, 40))
-    for k in range(n1):
-        a = 2 * math.pi * k / n1 + 0.2
-        put(ring1, cx + 37 * math.cos(a), cy + 37 * math.sin(a), min(34, 2 * math.pi * 37 / n1 * 0.9 + 12), math.degrees(a) + (90 if 'leaf_b' == ring1 else 45) + r.uniform(-4, 4))
-    for k in range(n2):
-        a = 2 * math.pi * k / n2
-        nm = ring2[k % 2]
-        put(nm, cx + 66 * math.cos(a), cy + 66 * math.sin(a), min(26, 2 * math.pi * 66 / n2 * 0.82), math.degrees(a) + (90 if nm == 'leaf_b' else 45) + r.uniform(-4, 4))
-    top, bot = BODY_Y + 10, BODY_Y + BODY_H - 10
-    corner = ['leaf', 'pebble', 'leaf_b', 'pebble_b', 'spark']
-    for j, yy in enumerate((top + 15, bot - 15)):
-        for k in range(5):
-            put(corner[(k + j + i) % 5], 10 + 16 + k * 32, yy, 27, r.uniform(-30, 30))
-    for k, (dx, dy) in enumerate([(-66, -86), (66, -86), (-66, 86), (66, 86)]):
-        pg.dot(cx + dx, cy + dy * 0.86, 1.2)
-    QA['notes'].append('p%d colouring: art fills %.0f%% of the bordered area' % (pg.n, used / ((CW - 20) * (BODY_H - 20)) * 100))
+    x0, y0, w, h = COL_REGION
+    cx, cy = x0 + w / 2, y0 + h / 2
+    draw_mandala(pg, cx, cy, 79, ('mandala', i))
+    obs = [(cx, cy, 80)]
+    for j, (dx, dy) in enumerate([(-62, -88), (62, -88), (-62, 88), (62, 88)]):
+        draw_mandala(pg, cx + dx, cy + dy, 17, ('rosette', i, j), nrings=3); obs.append((cx + dx, cy + dy, 18))
+    pct = pack(pg, COL_REGION, [(['leaf', 'leaf_b'], 15, 500), FILL], ('mandalafill', i), obs, count=False)
+    colour_note(pg, pct + (math.pi * 79 * 79 + 4 * math.pi * 17 * 17) / (w * h) * 100)
+    pg.art_area += 0
     return 'colour'
 
 
 def p_colcover(pg, s):
     pg.header('Colour your cover', art=False, label_style=True)
-    x0, y0, w, h = 10, BODY_Y + 10, CW - 20, BODY_H - 20
-    pattern(pg, NEUTRAL['main'], 'colcover', x0, y0, w, h, skip={(1, 2), (2, 2)})
-    bx, by = colx(4), y0 + 2 * h / 5 + (h / 5 - 34) / 2
+    x0, y0, w, h = COL_REGION
+    bx, by = colx(4), y0 + h / 2 - 17
+    t = NEUTRAL['main']
+    colour_note(pg, pack(pg, COL_REGION, [(t, 48, 250), (t, 32, 400), (t, 21, 500), (t, 13, 600), FILL], 'colcover',
+                         keep=[(bx, by, THIRD, 34)]))
     ys = pg.rows(pg.box(bx, by, THIRD, 34, str(YEAR)), by + 34)
     pg.text(bx + PAD, ys[0] - 1.6, 'Journal Planner')
     pg.wline(bx + PAD, bx + THIRD - PAD, ys[1])

@@ -30,3 +30,8 @@ Found while building the 198-page 2027 planner. "Did" says what this build chose
 21. **Export tooling is unspecified.** The skill says SVG paths but not how to reach a PDF with embedded fonts, links and greyscale only. Did: paths in Python, drawn with ReportLab. The A5 and Letter copies lose internal links and are over three times larger, because they are made by scaling pages.
 22. **Font sourcing.** No pointer to font files. Did: took OFL builds from the Fontsource npm packages. The Nunito file reports its family as "Nunito ExtraLight" inside the PDF although the weights are Regular and Bold.
 23. **Checklist item 11** asks to look at every rendered page. At 198 pages that was sampled (about 60 pages); the rest relies on the automated checks.
+
+## Feedback after the first build
+
+24. **The Quiet Line art style reads as too simple.** The first build followed section 7 (single contour, at most three detail strokes, odd clusters of five, sparse coverage) and the owner's reaction was that it is "not a full colouring planner" and "very simple". The second build breaks those rules on purpose: inner colouring bands in every large motif, dense multi-size packing on colouring pages and covers, true symmetric mandalas, motifs in empty calendar cells. Suggest: add a "full colouring" density level to the skill, with its own coverage ranges (covers about 60 to 70%), permission for symmetry on mandala pages, and a smaller minimum area for filler shapes.
+25. **The neutral set cannot make a mandala.** Leaves, pebbles, sparks and dots do not give radial petals. Did: generated petal, scallop and bead rings in code.

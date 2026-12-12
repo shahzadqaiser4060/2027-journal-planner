@@ -501,6 +501,11 @@ def pebble_b():
 
 
 @motif
+def bead():
+    return [('o', ell(50, 50, 46, 45))]
+
+
+@motif
 def spark():
     return [('o', P(star(50, 50, [47, 44, 46, 45], [15, 14, 16, 15])))]
 
@@ -556,13 +561,43 @@ def transform(path, f):
     return out
 
 
-def placed(name, cx, cy, size, rot=0, fit='max'):
+# Inner contours that split a shape into extra colourable bands ("rich" drawing, used at large sizes).
+NO_INSET = {'boot', 'wave_curl', 'ribbon', 'scarf', 'paper_plane', 'bird', 'pencil', 'bead', 'spark', 'sprout',
+            'snowflake', 'fern', 'pine_sprig', 'fallen_leaf', 'starfish', 'evening_star', 'honeycomb', 'daisy'}
+DOUBLE = {'pebble', 'pebble_b', 'cloud', 'cloud_b', 'drop', 'pip', 'lemon', 'hexcell', 'puddle_ring', 'pine_cone',
+          'orange_slice', 'shell'}
+
+
+def _inset(path, k):
+    q = path_points(path)
+    mx = (min(a[0] for a in q) + max(a[0] for a in q)) / 2
+    my = (min(a[1] for a in q) + max(a[1] for a in q)) / 2
+    return transform(path, lambda x, y: (mx + (x - mx) * k, my + (y - my) * k))
+
+
+def rich_parts(name):
+    out = []
+    for p in M[name]:
+        out.append(p)
+        if p[0] == 'o':
+            q = path_points(p[1])
+            small = min(max(a[0] for a in q) - min(a[0] for a in q), max(a[1] for a in q) - min(a[1] for a in q)) < 34
+            if name in ('honeycomb', 'daisy', 'snowflake', 'starfish', 'evening_star', 'spark', 'fallen_leaf'):
+                out.append(('i', _inset(p[1], 0.58)))
+            elif name not in NO_INSET and not small:
+                out.append(('i', _inset(p[1], 0.78)))
+                if name in DOUBLE:
+                    out.append(('i', _inset(p[1], 0.5)))
+    return out
+
+
+def placed(name, cx, cy, size, rot=0, fit='max', rich=False):
     """Return the motif's parts moved so its rotated bounding box is centred on (cx, cy) in mm.
     size is the bounding box's longest side (fit='max') or a (w, h) box to fit inside."""
     a = math.radians(rot)
     ca, sa = math.cos(a), math.sin(a)
     r = lambda x, y: ((x - 50) * ca - (y - 50) * sa, (x - 50) * sa + (y - 50) * ca)
-    parts = M[name]
+    parts = rich_parts(name) if rich else M[name]
     pts = []
     for p in parts:
         if p[0] == 'k':

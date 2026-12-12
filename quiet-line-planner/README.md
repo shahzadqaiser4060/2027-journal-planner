@@ -43,6 +43,8 @@ python3 src/build.py
 The page count of 198 comes from `START-HERE.html` ("198 pages"). Nineteen pages are colouring pages
 (one per ten pages, as the skill asks): one per month, six mandalas and the cover page.
 
+**Fuller colouring style.** After review the art was made much denser than skill v0.3 allows: every large motif has inner bands to colour, colouring pages and covers are packed with motifs of several sizes, the mandala pages are real radial mandalas, and every empty calendar cell holds a motif. This breaks the skill's "nothing crowded", cluster-of-five, coverage and no-symmetry rules on purpose.
+
 ## Quality checklist result (skill section 10)
 
 | # | Check | Result |
@@ -53,8 +55,8 @@ The page count of 198 comes from `START-HERE.html` ("198 pages"). Nineteen pages
 | 4 | Boxes on the 12-column grid, 4 mm and 3 mm gaps | Pass for boxes. Grids, trackers and tables use their own cells. |
 | 5 | Only four line weights | Pass: 0.3, 0.5, 0.75, 1.0 pt. |
 | 6 | Only three fonts and the listed sizes, one accent at most | Pass. |
-| 7 | Theme motifs only, coverage limits, 3 mm clearance | Pass, except colouring pages: 80 to 90% is not reachable (see SKILL-NOTES). They fill 46 to 86% of the bordered area. |
-| 8 | Shapes closed, unfilled, at least 4 mm (3 mm on colouring pages) | Pass. Stems and handles are open detail strokes; tiny spark spacers are exempt. |
+| 7 | Theme motifs only, coverage limits, 3 mm clearance | Theme motifs and clearance pass. Coverage is deliberately above the skill's limits on covers (about 59 to 65%) after the owner asked for a fuller colouring planner. Colouring pages are packed edge to edge inside the 10 mm border. |
+| 8 | Shapes closed, unfilled, at least 4 mm (3 mm on colouring pages) | Pass for outlines. Inner colouring bands, mandala petals and the small bead and spark fillers can be narrower than 3 mm. Stems and handles are open detail strokes. |
 | 9 | All content present, nothing invented, exact page count | Pass with the notes below. 198 pages. |
 | 10 | Footer, tabs and index numbers match | Pass. Tabs exist for the 12 months only (see SKILL-NOTES). |
 | 11 | Rendered pages looked at, fonts embedded | Pass. Contact sheets of about 60 pages were reviewed, not every page one by one. |
