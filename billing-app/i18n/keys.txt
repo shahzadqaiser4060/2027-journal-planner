@@ -131,7 +131,7 @@ Go home
 Gross profit
 Help
 Home
-How BillNest works
+How Billsafar works
 I owe them
 INPUT TAX (on purchases & expenses)
 In stock
@@ -295,7 +295,7 @@ Service
 Settings
 Share
 Spreadsheets
-Start using BillNest
+Start using Billsafar
 Stock
 Stock history
 Stock summary
@@ -404,7 +404,7 @@ No parties yet. Customers and suppliers appear here.
 No transactions yet. Tap ＋ New to create your first invoice.
 Nothing here yet.
 Could not save: device storage is full or blocked. Export a backup and remove old data.
-This file is not a BillNest backup.
+This file is not a Billsafar backup.
 Other (no tax)
 This number is already used
 new item(s) added
@@ -478,3 +478,4 @@ Alert at
 Refund received
 SALE INVOICE
 For
+Your business journey, one bill at a time

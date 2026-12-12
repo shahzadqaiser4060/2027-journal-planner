@@ -131,7 +131,7 @@ Ir para o início
 Lucro bruto
 Ajuda
 Início
-Como o BillNest funciona
+Como o Billsafar funciona
 Eu devo a eles
 IMPOSTO SOBRE ENTRADAS (compras e despesas)
 Em estoque
@@ -295,7 +295,7 @@ Serviço
 Configurações
 Compartilhar
 Planilhas
-Começar a usar o BillNest
+Começar a usar o Billsafar
 Estoque
 Histórico de estoque
 Resumo do estoque
@@ -404,7 +404,7 @@ Nenhum contato ainda. Clientes e fornecedores aparecem aqui.
 Nenhuma transação ainda. Toque em ＋ Novo para criar sua primeira fatura.
 Nada aqui ainda.
 Não foi possível salvar: armazenamento cheio ou bloqueado. Exporte um backup e remova dados antigos.
-Este arquivo não é um backup do BillNest.
+Este arquivo não é um backup do Billsafar.
 Outro (sem imposto)
 Este número já está em uso
 novo(s) item(ns) adicionado(s)
@@ -478,3 +478,4 @@ Alerta em
 Reembolso recebido
 FATURA DE VENDA
 Por
+A jornada do seu negócio, uma fatura de cada vez

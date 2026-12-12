@@ -131,7 +131,7 @@ Ana sayfaya dön
 Brüt kâr
 Yardım
 Ana sayfa
-BillNest nasıl çalışır
+Billsafar nasıl çalışır
 Ben borçluyum
 İNDİRİLECEK VERGİ (alış ve giderlerde)
 Stokta
@@ -295,7 +295,7 @@ Hizmet
 Ayarlar
 Paylaş
 Tablolar
-BillNest'i kullanmaya başla
+Billsafar'i kullanmaya başla
 Stok
 Stok geçmişi
 Stok özeti
@@ -404,7 +404,7 @@ Henüz cari yok. Müşteriler ve tedarikçiler burada görünür.
 Henüz işlem yok. İlk faturanız için ＋ Yeni'ye dokunun.
 Burada henüz bir şey yok.
 Kaydedilemedi: depolama dolu veya engelli. Yedek alın ve eski verileri silin.
-Bu dosya bir BillNest yedeği değil.
+Bu dosya bir Billsafar yedeği değil.
 Diğer (vergisiz)
 Bu numara zaten kullanılıyor
 yeni ürün eklendi
@@ -478,3 +478,4 @@ Uyarı:
 Alınan iade
 SATIŞ FATURASI
 Adına
+İşinizin yolculuğu, her faturayla bir adım

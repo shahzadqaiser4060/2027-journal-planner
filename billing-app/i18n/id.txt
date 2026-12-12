@@ -131,7 +131,7 @@ Ke beranda
 Laba kotor
 Bantuan
 Beranda
-Cara kerja BillNest
+Cara kerja Billsafar
 Saya berutang
 PAJAK MASUKAN (atas pembelian & pengeluaran)
 Stok
@@ -295,7 +295,7 @@ Jasa
 Pengaturan
 Bagikan
 Spreadsheet
-Mulai pakai BillNest
+Mulai pakai Billsafar
 Stok
 Riwayat stok
 Ringkasan stok
@@ -404,7 +404,7 @@ Belum ada kontak. Pelanggan dan pemasok muncul di sini.
 Belum ada transaksi. Ketuk ＋ Baru untuk membuat faktur pertama.
 Belum ada apa-apa di sini.
 Gagal menyimpan: penyimpanan penuh atau diblokir. Ekspor cadangan dan hapus data lama.
-File ini bukan cadangan BillNest.
+File ini bukan cadangan Billsafar.
 Lainnya (tanpa pajak)
 Nomor ini sudah dipakai
 barang baru ditambahkan
@@ -478,3 +478,4 @@ Peringatan pada
 Refund diterima
 FAKTUR PENJUALAN
 Untuk
+Perjalanan bisnis Anda, satu tagihan demi satu tagihan

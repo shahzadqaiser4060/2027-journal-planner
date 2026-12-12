@@ -131,7 +131,7 @@ Ir al inicio
 Beneficio bruto
 Ayuda
 Inicio
-Cómo funciona BillNest
+Cómo funciona Billsafar
 Yo les debo
 IMPUESTO SOPORTADO (en compras y gastos)
 En stock
@@ -295,7 +295,7 @@ Servicio
 Ajustes
 Compartir
 Hojas de cálculo
-Empezar a usar BillNest
+Empezar a usar Billsafar
 Stock
 Historial de stock
 Resumen de stock
@@ -404,7 +404,7 @@ Aún no hay contactos. Aquí aparecerán clientes y proveedores.
 Aún no hay transacciones. Toca ＋ Nuevo para crear tu primera factura.
 Aún no hay nada aquí.
 No se pudo guardar: el almacenamiento está lleno o bloqueado. Exporta una copia y borra datos antiguos.
-Este archivo no es una copia de BillNest.
+Este archivo no es una copia de Billsafar.
 Otro (sin impuesto)
 Este número ya está en uso
 artículo(s) nuevo(s) añadido(s)
@@ -478,3 +478,4 @@ Alerta en
 Reembolso recibido
 FACTURA DE VENTA
 Por
+El viaje de tu negocio, factura a factura

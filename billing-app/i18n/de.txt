@@ -131,7 +131,7 @@ Zur Startseite
 Rohgewinn
 Hilfe
 Start
-So funktioniert BillNest
+So funktioniert Billsafar
 Ich schulde ihnen
 VORSTEUER (auf Einkäufe & Ausgaben)
 Auf Lager
@@ -295,7 +295,7 @@ Leistung
 Einstellungen
 Teilen
 Tabellen
-BillNest starten
+Billsafar starten
 Bestand
 Bestandsverlauf
 Bestandsübersicht
@@ -404,7 +404,7 @@ Noch keine Kontakte. Kunden und Lieferanten erscheinen hier.
 Noch keine Buchungen. Tippen Sie auf ＋ Neu für Ihre erste Rechnung.
 Hier ist noch nichts.
 Speichern nicht möglich: Speicher voll oder gesperrt. Exportieren Sie eine Sicherung und löschen Sie alte Daten.
-Diese Datei ist keine BillNest-Sicherung.
+Diese Datei ist keine Billsafar-Sicherung.
 Sonstiges (keine Steuer)
 Diese Nummer ist bereits vergeben
 neue(r) Artikel hinzugefügt
@@ -478,3 +478,4 @@ Warnung bei
 Erstattung erhalten
 VERKAUFSRECHNUNG
 Für
+Die Reise Ihres Unternehmens – Rechnung für Rechnung

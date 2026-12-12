@@ -1,8 +1,8 @@
-# BillNest — Analysis, Reverse Engineering & Build Plan
+# Billsafar — Analysis, Reverse Engineering & Build Plan
 
 **Goal:** build our own billing, invoicing, stock and accounts app for small businesses. It should do everything the market leader (Vyapar) does, then do it better.
 
-> **BillNest** is a working name. Change it before launch, and check that the name and domain are free.
+> **Billsafar** is a working name. Change it before launch, and check that the name and domain are free.
 > We copy *features and workflows* only. We never copy Vyapar's name, logo, screens, artwork or text.
 
 ---
@@ -24,10 +24,10 @@
 
 ## 2. Feature breakdown (reverse engineering)
 
-What the reference app does, and whether BillNest v1 does it today.
+What the reference app does, and whether Billsafar v1 does it today.
 
 ### 2.1 Sales
-| Feature | What it does | BillNest v1 |
+| Feature | What it does | Billsafar v1 |
 |---|---|---|
 | Sale invoice | Bill with items, qty, rate, discount, tax, total, amount received | ✅ |
 | Tax invoice format | "TAX INVOICE" title, seller and buyer TRN/GSTIN, tax split by rate | ✅ |
@@ -42,7 +42,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Amount in words | On printed invoice | ✅ |
 
 ### 2.2 Purchases
-| Feature | BillNest v1 |
+| Feature | Billsafar v1 |
 |---|---|
 | Purchase bill (adds stock, records what you owe) | ✅ |
 | Purchase order → bill | ✅ |
@@ -50,7 +50,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Payment out (to supplier) | ✅ |
 
 ### 2.3 Parties (customers & suppliers)
-| Feature | BillNest v1 |
+| Feature | Billsafar v1 |
 |---|---|
 | Party list with balances ("to receive" / "to pay") | ✅ |
 | Opening balance | ✅ |
@@ -60,7 +60,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Party groups, credit limit, shipping address | ⏳ Phase 2 |
 
 ### 2.4 Items & inventory
-| Feature | BillNest v1 |
+| Feature | Billsafar v1 |
 |---|---|
 | Products and services, units, sale and purchase price, tax % | ✅ |
 | Live stock (purchases add, sales remove, returns reverse) | ✅ |
@@ -72,7 +72,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Price lists (wholesale vs retail), item images, variants | ⏳ Phase 2 |
 
 ### 2.5 Money
-| Feature | BillNest v1 |
+| Feature | Billsafar v1 |
 |---|---|
 | Cash in hand + several bank accounts | ✅ |
 | Transfers between accounts, cash adjustments | ✅ |
@@ -80,7 +80,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Cheque tracking (open / cleared), loans | ⏳ Phase 2 |
 
 ### 2.6 Reports
-| Report | BillNest v1 |
+| Report | Billsafar v1 |
 |---|---|
 | Sales, Purchases, Day book | ✅ |
 | Profit & loss | ✅ |
@@ -93,7 +93,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Balance sheet, GSTR-1 / GSTR-3B / UAE VAT-201 formats | ⏳ Phase 2–3 |
 
 ### 2.7 Printing & sharing
-| Feature | BillNest v1 |
+| Feature | Billsafar v1 |
 |---|---|
 | A4 invoice with logo, bank details, terms, signature | ✅ |
 | Thermal 80 mm receipt | ✅ |
@@ -103,7 +103,7 @@ What the reference app does, and whether BillNest v1 does it today.
 | Bluetooth thermal printer direct | ⏳ native app phase |
 
 ### 2.8 Business setup & data
-| Feature | BillNest v1 |
+| Feature | Billsafar v1 |
 |---|---|
 | Business profile, logo, tax number | ✅ |
 | Country presets: UAE, Saudi, Oman, Bahrain, India, Pakistan, UK, US | ✅ |

@@ -1,6 +1,6 @@
 {
-  "name": "BillNest — Billing, Invoices & Stock",
-  "short_name": "BillNest",
+  "name": "Billsafar — Billing, Invoices & Stock",
+  "short_name": "Billsafar",
   "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",

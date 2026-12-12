@@ -131,7 +131,7 @@ Accueil
 Marge brute
 Aide
 Accueil
-Comment fonctionne BillNest
+Comment fonctionne Billsafar
 Je leur dois
 TAXE DÉDUCTIBLE (sur achats et dépenses)
 En stock
@@ -295,7 +295,7 @@ Service
 Réglages
 Partager
 Tableurs
-Commencer avec BillNest
+Commencer avec Billsafar
 Stock
 Historique du stock
 Résumé du stock
@@ -404,7 +404,7 @@ Aucun tiers. Les clients et fournisseurs apparaîtront ici.
 Aucune opération. Touchez ＋ Nouveau pour créer votre première facture.
 Rien ici pour l'instant.
 Enregistrement impossible : stockage plein ou bloqué. Exportez une sauvegarde et supprimez d'anciennes données.
-Ce fichier n'est pas une sauvegarde BillNest.
+Ce fichier n'est pas une sauvegarde Billsafar.
 Autre (sans taxe)
 Ce numéro est déjà utilisé
 nouvel(s) article(s) ajouté(s)
@@ -478,3 +478,4 @@ Alerte à
 Remboursement reçu
 FACTURE DE VENTE
 Pour
+Le voyage de votre entreprise, une facture à la fois

@@ -6,7 +6,7 @@ Interactive 2027 planner and journal.
 - Ink (black & white) edition: bujo.html
 - Buyer guide: START-HERE.html
 
-## BillNest (billing app, working name)
+## Billsafar (billing app, working name)
 
 Offline billing, invoicing, stock and accounts app for small businesses (VAT/GST ready).
 
